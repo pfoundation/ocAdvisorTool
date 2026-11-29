@@ -360,7 +360,7 @@ first refresh. Regenerate the shipped data with
 --refresh-snapshot` (mappings only without the flag; the docs recommend
 refreshing the user snapshot instead of rerunning this).
 
-The bundled baseline was fetched 2026-11-28 (768 models, Intelligence Index
+The bundled baseline was fetched 2026-11-29 (768 models, Intelligence Index
 v5) and includes the default advisor, Claude Fable 5.2. Its bindings (both
 the `anthropic` and `opencode` routes, every effort) are pinned to the stable
 Artificial Analysis IDs from its public model page. A model pinned this way

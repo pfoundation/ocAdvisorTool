@@ -3,7 +3,7 @@
   "source": "artificial-analysis",
   "sourceURL": "https://artificialanalysis.ai/",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
-  "fetchedAt": "2026-11-28T00:42:21.489Z",
+  "fetchedAt": "2026-11-29T20:22:46.356Z",
   "contentHash": "952b134f52420369c701ab8c79a086fe7fbee4598a656bf2f28ffa4ed704b27f",
   "methodologyVersion": "artificial_analysis_intelligence_index v5",
   "metricDefinitions": [
