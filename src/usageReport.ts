@@ -11,10 +11,10 @@
  * Run: bun src/usageReport.ts [--days N] [--advisor-model ID]
  *
  * The eligibility proxy excludes the advisor model itself (it cannot consult
- * itself) and every Claude Fable model (blocked from the advisor);
- * --advisor-model overrides which advisor id that is. A window spanning an
- * advisor-model change counts pre-switch advisor sessions as eligible, which
- * slightly understates coverage for those days.
+ * itself), every Claude Fable model, and Gemini 4 Neon (blocked from the
+ * advisor); --advisor-model overrides which advisor id that is. A window
+ * spanning an advisor-model change counts pre-switch advisor sessions as
+ * eligible, which slightly understates coverage for those days.
  */
 import { Database } from "bun:sqlite";
 import { homedir } from "os";
@@ -25,7 +25,11 @@ import {
   queryAdvisorHistory,
   sessionsWithAdvice,
 } from "./advisorHistory.js";
-import { isFableModel, normalizeModelID } from "./modelProfiles.js";
+import {
+  isFableModel,
+  isGemini4NeonModel,
+  normalizeModelID,
+} from "./modelProfiles.js";
 import { loadToolNamesInWindow, withPartContent } from "./sessionParts.js";
 
 const DB_PATH = join(homedir(), ".local/share/opencode/opencode.db");
@@ -211,10 +215,10 @@ function queryEligibility(
     }
     const model = data.model || {};
     const id = String(model.id || model.modelID || "");
-    // Advisor-model and Fable sessions cannot consult the advisor; they are
-    // ineligible.
+    // Advisor-model, Fable, and Gemini 4 Neon sessions cannot consult the
+    // advisor; they are ineligible.
     if (id && normalizeModelID(id) === normalizeModelID(advisorModel)) continue;
-    if (id && isFableModel(id)) continue;
+    if (id && (isFableModel(id) || isGemini4NeonModel(id))) continue;
     let entry = stats.get(row.session_id);
     if (!entry) {
       entry = { nonAdvisorTools: 0, writes: false };

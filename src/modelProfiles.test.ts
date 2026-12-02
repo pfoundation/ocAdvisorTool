@@ -2,6 +2,7 @@ import { Database } from "bun:sqlite";
 import { describe, expect, test } from "bun:test";
 import {
   isFableModel,
+  isGemini4NeonModel,
   resolveAdvisorProfile,
   resolveRequesterProfile,
 } from "./modelProfiles";
@@ -441,6 +442,37 @@ describe("isFableModel", () => {
       "",
     ]) {
       expect(isFableModel(id)).toBe(false);
+    }
+  });
+});
+
+describe("isGemini4NeonModel", () => {
+  test("matches Gemini 4 Neon on any route or tag", () => {
+    for (const id of [
+      "gemini-4-neon",
+      "google/gemini-4-neon",
+      "opencode/gemini-4-neon",
+      "openrouter/google/gemini-4-neon",
+      "~google/gemini-4-neon-preview",
+      "gemini-4-neon-latest",
+      "Gemini-4-Neon",
+      "gemini-4.neon",
+    ]) {
+      expect(isGemini4NeonModel(id)).toBe(true);
+    }
+  });
+
+  test("ignores other Gemini 4 models and lookalikes", () => {
+    for (const id of [
+      "gemini-4-hydrogen",
+      "google/gemini-4-carbon",
+      "opencode/gemini-4-argon",
+      "gemini-4-neonx",
+      "gemini-4-neon2",
+      "neon",
+      "",
+    ]) {
+      expect(isGemini4NeonModel(id)).toBe(false);
     }
   });
 });

@@ -66,6 +66,14 @@ export function isFableModel(id: string): boolean {
   return normalizeModelID(id).startsWith("claude-fable-");
 }
 
+// Gemini 4 Neon models (any route, tag, or effort) never consult the advisor.
+export function isGemini4NeonModel(id: string): boolean {
+  const normalized = normalizeModelID(id);
+  return (
+    normalized === "gemini-4-neon" || normalized.startsWith("gemini-4-neon-")
+  );
+}
+
 function parseModelShape(value: unknown): ParsedModel | null {
   if (!value || typeof value !== "object") return null;
   const shape = value as Record<string, unknown>;

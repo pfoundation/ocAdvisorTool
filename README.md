@@ -2,7 +2,7 @@
 
 OpenCode V2 plugin: consult Claude Fable 5.2 as a senior advisor with your
 full session transcript (including parent sessions for subagents). Claude
-Fable sessions never see or invoke the advisor.
+Fable and Gemini 4 Neon sessions never see or invoke the advisor.
 
 ## Installation
 
@@ -158,6 +158,14 @@ hidden, and direct calls return
 The configured advisor model itself still reports the self-consultation
 notice. Other models, including Claude Opus 5.5, can use the advisor.
 
+Gemini 4 Neon callers are also always excluded, independent of the configured
+advisor and of `disabledForModels`: any model id whose last path segment is
+`gemini-4-neon` or starts with `gemini-4-neon-` (on any provider route and at
+any effort) has the tool hidden, and direct calls return
+`advisor is disabled (Gemini 4 Neon): <provider/model> cannot consult the advisor.`
+with outcome `skipped_model`. Other Gemini 4 models (`gemini-4-hydrogen`,
+`gemini-4-carbon`, `gemini-4-argon`) remain eligible.
+
 ## Usage policy (what agents are told)
 
 Use `advisor` when an independent perspective could improve the approach, help
@@ -185,8 +193,8 @@ Rules enforced by the tool description and an injected session instruction:
   counter-evidence. Clear factual corrections do not need another
   confirmation call.
 - The tool is hidden in sessions already running the advisor model (any
-  route, any effort), in Claude Fable sessions, and in sessions whose caller
-  model is listed in `disabledForModels`. Direct calls there return a disabled notice and do
+  route, any effort), in Claude Fable and Gemini 4 Neon sessions, and in
+  sessions whose caller model is listed in `disabledForModels`. Direct calls there return a disabled notice and do
   not run TypeSafe screening or advisor generation. Eligibility is
   reevaluated per request, so switching models mid-session takes effect
   immediately; a child session uses its own model, not the parent's.
@@ -478,8 +486,8 @@ The equivalent environment variable is
   TUI. As a direct tool, the TUI's tool log shows the call's `mode`,
   `trigger`, and `question` fields followed by `output:` with the answer.
   Direct calls also avoid Code Mode's output-size truncation. The `context`
-  hook can only hide the tool (advisor-model sessions, Claude Fable sessions,
-  and `disabledForModels` callers), never add one, and the selective-use instruction is injected
+  hook can only hide the tool (advisor-model sessions, Claude Fable and
+  Gemini 4 Neon sessions, and `disabledForModels` callers), never add one, and the selective-use instruction is injected
   only when the tool is available to the request.
 - Before each consultation it checks OpenCode for support of the configured
   advisor model: the provider is enabled (`provider.get`), the model is
@@ -532,7 +540,7 @@ The equivalent environment variable is
   what is new since then.
 - Real failures (provider/model/connection issues, missing
   transcript/session) throw so OpenCode records them as errors instead of
-  silent `completed` results. Self, Fable, and configured-model skips still return
+  silent `completed` results. Self, Fable, Gemini 4 Neon, and configured-model skips still return
   a disabled notice without TypeSafe or advisor requests.
 
 ## Metrics
@@ -553,7 +561,8 @@ the Opus 5.5 advisor change also used `skipped_fable` for self-consultation
 skips; self-consultation rows now use `skipped_self`.
 When the tool is hidden for the request, there is no invocation and no
 metrics row. A direct call that still reaches the executor for an excluded
-caller records one `skipped_model` line and no TypeSafe gate field.
+caller (built-in Gemini 4 Neon block or `disabledForModels`) records one
+`skipped_model` line and no TypeSafe gate field.
 
 Gate-enabled calls also carry a compact `benchmarks` object: snapshot source
 (`user`/`seed`/`unavailable`), content hash, fetch time, hash-verified flag,

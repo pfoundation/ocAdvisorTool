@@ -6,6 +6,7 @@ import {
   isAdvisorToolName,
   isDisabledNotice,
   isFailureFooter,
+  isGemini4NeonDisabledNotice,
   isSelfConsultNotice,
   isSkipNotice,
   queryAdvisorHistory,
@@ -194,6 +195,29 @@ describe("queryAdvisorHistory", () => {
     ]);
     const history = queryAdvisorHistory(db, START, END);
     expect(countGenerations(history.calls)).toEqual({ skipped_fable: 1 });
+    expect(sessionsWithAdvice(history.calls).size).toBe(0);
+  });
+
+  test("classifies the built-in Gemini 4 Neon notice as skipped_model", () => {
+    const notice =
+      "advisor is disabled (Gemini 4 Neon): opencode/gemini-4-neon cannot consult the advisor.";
+    expect(isGemini4NeonDisabledNotice(notice)).toBe(true);
+    expect(
+      isGemini4NeonDisabledNotice(
+        "advisor is disabled (Fable): anthropic/claude-fable-5-1 cannot consult the advisor.",
+      ),
+    ).toBe(false);
+    const db = openFixtureDb();
+    addAssistant(db, "msg_1", "ses_a", START + 1000, [
+      toolBlock("call_1", {
+        status: "completed",
+        input: { mode: "general" },
+        content: [{ type: "text", text: notice }],
+        time: { ran: START + 1000 },
+      }),
+    ]);
+    const history = queryAdvisorHistory(db, START, END);
+    expect(countGenerations(history.calls)).toEqual({ skipped_model: 1 });
     expect(sessionsWithAdvice(history.calls).size).toBe(0);
   });
 
