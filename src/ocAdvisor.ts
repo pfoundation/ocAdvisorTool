@@ -22,6 +22,7 @@ import {
 } from "./benchmarkStore.js";
 import {
   isFableModel,
+  isGemini4NeonModel,
   normalizeModelID,
   resolveAdvisorProfile,
   resolveRequesterProfile,
@@ -73,6 +74,8 @@ const SELF_CONSULT_PREFIX =
   "advisor is disabled: the current model is already the advisor model";
 // Prefix of the built-in Fable-family notice; history parsing matches it.
 const FABLE_DISABLED_PREFIX = "advisor is disabled (Fable):";
+// Prefix of the built-in Gemini 4 Neon notice; history parsing matches it.
+const GEMINI_4_NEON_DISABLED_PREFIX = "advisor is disabled (Gemini 4 Neon):";
 
 // The advisor model is configurable via plugin options in opencode.json
 // (`{ "package": "...", "options": { "model": "anthropic/claude-fable-5-2#xhigh" } }`)
@@ -744,6 +747,15 @@ function advisorDisabledReason(
     return {
       outcome: "skipped_fable",
       message: `${FABLE_DISABLED_PREFIX} ${ref} cannot consult the advisor.`,
+    };
+  }
+  // Built in and independent of the configured advisor: Gemini 4 Neon callers
+  // on any route, tag, or effort never see or invoke the advisor.
+  if (id && isGemini4NeonModel(String(id))) {
+    const ref = provider ? `${provider}/${id}` : String(id);
+    return {
+      outcome: "skipped_model",
+      message: `${GEMINI_4_NEON_DISABLED_PREFIX} ${ref} cannot consult the advisor.`,
     };
   }
   if (!provider || !id) return null;
@@ -2757,7 +2769,7 @@ export async function setupOcAdvisorV2(
         if (!event.tools) return;
         // `event.tools` lists the direct tools available to this request.
         // OpenCode drops entries a hook adds for tools it did not register,
-        // so the hook can only hide the tool (advisor-model, Fable, or opted-out sessions),
+        // so the hook can only hide the tool (advisor-model, Fable, Gemini 4 Neon, or opted-out sessions),
         // never add it. The checkpoint instruction is injected only when
         // the tool is actually available, e.g. not when a permission rule
         // removed it.

@@ -1284,6 +1284,39 @@ describe("context hook", () => {
     expect(opus.system).toHaveLength(2);
   });
 
+  test("hides the tool for Gemini 4 Neon and keeps it for other Gemini 4 models", async () => {
+    const handler = await captureHook();
+    for (const model of [
+      { providerID: "google", id: "gemini-4-neon", variant: "high" },
+      { providerID: "opencode", id: "gemini-4-neon", variant: "xhigh" },
+    ]) {
+      const neon = {
+        model,
+        tools: {
+          advisor: { description: "x", input: {} },
+          ocAdvisor: { description: "legacy", input: {} },
+        } as Record<string, unknown>,
+        system: [{ type: "text", text: "base prompt" }],
+      };
+      handler(neon);
+      expect(neon.tools.advisor).toBeUndefined();
+      expect(neon.tools.ocAdvisor).toBeUndefined();
+      expect(neon.system).toHaveLength(1);
+    }
+
+    const hydrogen = {
+      model: { providerID: "opencode", id: "gemini-4-hydrogen" },
+      tools: { advisor: { description: "x", input: {} } } as Record<
+        string,
+        unknown
+      >,
+      system: [{ type: "text", text: "base prompt" }],
+    };
+    handler(hydrogen);
+    expect(hydrogen.tools.advisor).toBeDefined();
+    expect(hydrogen.system).toHaveLength(2);
+  });
+
   test("hides advisor tools for configured caller models", async () => {
     const handler = await captureHook({
       disabledForModels: ["openai/gpt-6-astra"],
@@ -1939,6 +1972,71 @@ describe("advisorDisabledReason", () => {
       expect(
         advisorDisabledReason(
           { providerID: "anthropic", id },
+          DEFAULT_ADVISOR_CONFIG,
+        ),
+      ).toBeNull();
+    }
+  });
+
+  test("blocks Gemini 4 Neon on any route, tag, or effort", () => {
+    const callers = [
+      { providerID: "google", id: "gemini-4-neon" },
+      { providerID: "opencode", id: "gemini-4-neon", variant: "xhigh" },
+      { providerID: "openrouter", id: "google/gemini-4-neon" },
+      { providerID: "google", id: "gemini-4-neon-preview" },
+      { provider: "opencode", modelID: "Gemini-4-Neon" },
+      { id: "gemini-4-neon" },
+    ];
+    for (const caller of callers) {
+      expect(
+        advisorDisabledReason(caller, DEFAULT_ADVISOR_CONFIG)?.outcome,
+      ).toBe("skipped_model");
+    }
+    expect(
+      advisorDisabledReason(
+        { providerID: "opencode", id: "gemini-4-neon", variant: "xhigh" },
+        DEFAULT_ADVISOR_CONFIG,
+      ),
+    ).toEqual({
+      outcome: "skipped_model",
+      message:
+        "advisor is disabled (Gemini 4 Neon): opencode/gemini-4-neon cannot consult the advisor.",
+    });
+  });
+
+  test("blocks Gemini 4 Neon even when another advisor model is configured and keeps self-skip ahead", () => {
+    const opusAdvisor = { ...DEFAULT_ADVISOR_CONFIG, model: "claude-opus-5-5" };
+    expect(
+      advisorDisabledReason(
+        { providerID: "google", id: "gemini-4-neon" },
+        opusAdvisor,
+      )?.outcome,
+    ).toBe("skipped_model");
+
+    const neonAdvisor = {
+      ...DEFAULT_ADVISOR_CONFIG,
+      provider: "google",
+      model: "gemini-4-neon",
+    };
+    expect(
+      advisorDisabledReason(
+        { providerID: "opencode", id: "gemini-4-neon" },
+        neonAdvisor,
+      )?.outcome,
+    ).toBe("skipped_self");
+  });
+
+  test("does not block other Gemini 4 models or lookalikes", () => {
+    for (const id of [
+      "gemini-4-hydrogen",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-4-neonx",
+      "neon",
+    ]) {
+      expect(
+        advisorDisabledReason(
+          { providerID: "google", id },
           DEFAULT_ADVISOR_CONFIG,
         ),
       ).toBeNull();

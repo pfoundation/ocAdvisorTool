@@ -598,6 +598,42 @@ describe("runAdvisor with the TypeSafe gate", () => {
     expect(metricRecords()[0].outcome).toBe("skipped_fable");
   });
 
+  test("skips Gemini 4 Neon callers before TypeSafe or generation", async () => {
+    const { client, calls } = stubGate(gateResponse(0.9));
+    const { runtime, generated, counts } = runtimeWith({
+      gateClient: client,
+    });
+    setSessionModel("ses_fixture", {
+      providerID: "opencode",
+      id: "gemini-4-neon",
+    });
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "plan",
+      trigger: "before_approach",
+      question: "Should we consult?",
+      config: baseConfig(),
+    });
+    expect(text).toBe(
+      "advisor is disabled (Gemini 4 Neon): opencode/gemini-4-neon cannot consult the advisor.",
+    );
+    expect(calls.length).toBe(0);
+    expect(generated.length).toBe(0);
+    expect(counts).toEqual({
+      providerGet: 0,
+      modelList: 0,
+      connectionActive: 0,
+      sessionCreate: 0,
+      switchModel: 0,
+    });
+    const records = metricRecords();
+    expect(records).toHaveLength(1);
+    expect(records[0].outcome).toBe("skipped_model");
+    expect(records[0].gate).toBeUndefined();
+    expect(records[0].callerModel).toBe("opencode/gemini-4-neon");
+  });
+
   test("skips configured caller models before TypeSafe or generation", async () => {
     const { client, calls } = stubGate(gateResponse(0.9));
     const { runtime, generated, counts } = runtimeWith({

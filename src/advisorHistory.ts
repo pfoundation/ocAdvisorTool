@@ -73,6 +73,10 @@ export function isModelOptOutNotice(output: string): boolean {
   return output.startsWith("advisor is disabled (model opt-out):");
 }
 
+export function isGemini4NeonDisabledNotice(output: string): boolean {
+  return output.startsWith("advisor is disabled (Gemini 4 Neon):");
+}
+
 export function isSkipNotice(output: string): boolean {
   return output.startsWith("advisor consultation skipped");
 }
@@ -109,7 +113,9 @@ function generationFrom(
     return "running";
   }
   if (!hadOutput || !output.trim()) return "unknown";
-  if (isModelOptOutNotice(output)) return "skipped_model";
+  if (isModelOptOutNotice(output) || isGemini4NeonDisabledNotice(output)) {
+    return "skipped_model";
+  }
   if (isSelfConsultNotice(output)) return "skipped_self";
   if (isDisabledNotice(output)) return "skipped_fable";
   if (isSkipNotice(output)) return "skipped_typesafe";
