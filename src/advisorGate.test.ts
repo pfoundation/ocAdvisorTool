@@ -208,7 +208,7 @@ function runtimeWith(options: {
 
 function setSessionModel(
   sessionId: string,
-  model: { providerID: string; id: string },
+  model: { providerID: string; id: string; variant?: string },
 ): void {
   const db = new Database(dbPath);
   db.query("UPDATE session_v2 SET model = ? WHERE id = ?").run(
@@ -574,64 +574,29 @@ describe("runAdvisor with the TypeSafe gate", () => {
     expect(records[0].outcome).toBe("skipped_self");
   });
 
-  test("blocks other Fable callers before TypeSafe or generation", async () => {
-    const { client, calls } = stubGate(gateResponse(0.9));
-    const { runtime, generated } = runtimeWith({ gateClient: client });
-    const db = new Database(dbPath);
-    db.query("UPDATE session_v2 SET model = ? WHERE id = ?").run(
-      JSON.stringify({ providerID: "opencode", id: "claude-fable-5-1" }),
-      "ses_fixture",
-    );
-    db.close();
-    const text = await runAdvisor({
-      runtime,
-      sessionId: "ses_fixture",
-      mode: "general",
-      question: "Anything",
-      config: baseConfig(),
-    });
-    expect(text).toBe(
-      "advisor is disabled (Fable): opencode/claude-fable-5-1 cannot consult the advisor.",
-    );
-    expect(calls.length).toBe(0);
-    expect(generated.length).toBe(0);
-    expect(metricRecords()[0].outcome).toBe("skipped_fable");
-  });
-
-  test("skips Gemini 4 Neon callers before TypeSafe or generation", async () => {
-    const { client, calls } = stubGate(gateResponse(0.9));
-    const { runtime, generated, counts } = runtimeWith({
-      gateClient: client,
-    });
-    setSessionModel("ses_fixture", {
-      providerID: "opencode",
-      id: "gemini-4-neon",
-    });
-    const text = await runAdvisor({
-      runtime,
-      sessionId: "ses_fixture",
-      mode: "plan",
-      trigger: "before_approach",
-      question: "Should we consult?",
-      config: baseConfig(),
-    });
-    expect(text).toBe(
-      "advisor is disabled (Gemini 4 Neon): opencode/gemini-4-neon cannot consult the advisor.",
-    );
-    expect(calls.length).toBe(0);
-    expect(generated.length).toBe(0);
-    expect(counts).toEqual({
-      providerGet: 0,
-      modelList: 0,
-      connectionActive: 0,
-      sessionCreate: 0,
-      switchModel: 0,
-    });
-    const records = metricRecords();
-    expect(records).toHaveLength(1);
-    expect(records[0].outcome).toBe("skipped_model");
-    expect(records[0].gate).toBeUndefined();
-    expect(records[0].callerModel).toBe("opencode/gemini-4-neon");
+  test("allows Fable and Neon callers through normal screening and generation", async () => {
+    for (const id of ["claude-fable-5-1", "gemini-4-neon"]) {
+      const { client, calls } = stubGate(gateResponse(0.9));
+      const { runtime, generated } = runtimeWith({ gateClient: client });
+      // The test provider is deliberately unmapped, isolating model-family
+      // eligibility from the separate benchmark prefilter.
+      setSessionModel("ses_fixture", { providerID: "test", id });
+      const text = await runAdvisor({
+        runtime,
+        sessionId: "ses_fixture",
+        mode: "plan",
+        trigger: "before_approach",
+        question: "Should we consult?",
+        config: baseConfig(),
+      });
+      expect(text).toContain("advisor answer");
+      expect(calls).toHaveLength(1);
+      expect(generated).toHaveLength(1);
+    }
+    expect(metricRecords().map((row) => row.outcome)).toEqual([
+      "advisor_response",
+      "advisor_response",
+    ]);
   });
 
   test("skips configured caller models before TypeSafe or generation", async () => {
@@ -1310,6 +1275,9 @@ describe("runAdvisor benchmark evidence", () => {
   function writeBenchmarkFiles(scores: {
     requesterCoding: number;
     advisorCoding: number;
+    requesterIntelligence?: number;
+    advisorIntelligence?: number;
+    requesterVariant?: string;
   }): { snapshotPath: string; mappingsPath: string; contentHash: string } {
     const endpoint = "https://artificialanalysis.ai/api/v2/data/llms/models";
     const models = [
@@ -1322,7 +1290,8 @@ describe("runAdvisor benchmark evidence", () => {
         evaluatedAt: null,
         evaluations: {
           artificial_analysis_coding_index: scores.requesterCoding,
-          artificial_analysis_intelligence_index: 62,
+          artificial_analysis_intelligence_index:
+            scores.requesterIntelligence ?? 62,
           hle: 0.3,
           gpqa: 0.7,
         },
@@ -1336,7 +1305,8 @@ describe("runAdvisor benchmark evidence", () => {
         evaluatedAt: null,
         evaluations: {
           artificial_analysis_coding_index: scores.advisorCoding,
-          artificial_analysis_intelligence_index: 82,
+          artificial_analysis_intelligence_index:
+            scores.advisorIntelligence ?? 82,
           hle: 0.6,
           gpqa: null,
         },
@@ -1372,7 +1342,7 @@ describe("runAdvisor benchmark evidence", () => {
           {
             providerID: "meta",
             modelID: "muse-spark-1.3",
-            variant: null,
+            variant: scores.requesterVariant ?? null,
             aaModelID: "synthetic-aa-r",
             evaluatedEffort: "max",
             evidenceURL: "https://artificialanalysis.ai/synthetic",
@@ -1415,6 +1385,72 @@ describe("runAdvisor benchmark evidence", () => {
         seedMappingsPath,
       },
     };
+  }
+
+  function writeUnsupportedVariantBenchmarkFiles(scores: {
+    unsupportedAdvisorIntelligence: number;
+    defaultAdvisorIntelligence: number;
+  }): { snapshotPath: string; mappingsPath: string; contentHash: string } {
+    const written = writeBenchmarkFiles({
+      requesterCoding: 60,
+      advisorCoding: 80,
+      requesterIntelligence: 60,
+      advisorIntelligence: scores.unsupportedAdvisorIntelligence,
+      requesterVariant: "high",
+    });
+    setSessionModel("ses_fixture", {
+      providerID: "meta",
+      id: "muse-spark-1.3",
+      variant: "high",
+    });
+
+    const snapshot = JSON.parse(
+      readFileSync(written.snapshotPath, "utf8"),
+    ) as Record<string, any>;
+    const defaultAdvisor = {
+      ...snapshot.models[1],
+      id: "synthetic-aa-a-default",
+      name: "Synthetic Advisor Default",
+      slug: "synthetic-advisor-default",
+      evaluations: {
+        ...snapshot.models[1].evaluations,
+        artificial_analysis_intelligence_index:
+          scores.defaultAdvisorIntelligence,
+      },
+    };
+    snapshot.models.push(defaultAdvisor);
+    snapshot.contentHash = computeSnapshotHash({
+      source: "artificial-analysis",
+      endpoint: snapshot.endpoint,
+      methodologyVersion: null,
+      models: snapshot.models,
+    });
+    writeFileSync(written.snapshotPath, JSON.stringify(snapshot));
+
+    const mappings = JSON.parse(
+      readFileSync(written.mappingsPath, "utf8"),
+    ) as Record<string, any>;
+    mappings.bindings.push({
+      providerID: "anthropic",
+      modelID: "claude-fable-5-2",
+      variant: null,
+      aaModelID: defaultAdvisor.id,
+      evaluatedEffort: "max",
+      evidenceURL: "https://artificialanalysis.ai/synthetic",
+    });
+    writeFileSync(written.mappingsPath, JSON.stringify(mappings));
+    return { ...written, contentHash: snapshot.contentHash };
+  }
+
+  function onlyHighAdvisor(runtime: V2PluginContext): void {
+    runtime.catalog!.model!.list = async () => [
+      {
+        providerID: "anthropic",
+        id: "claude-fable-5-2",
+        enabled: true,
+        variants: [{ id: "high" }],
+      },
+    ];
   }
 
   test("sends profiles, scores, and deltas to the gate", async () => {
@@ -1547,13 +1583,13 @@ describe("runAdvisor benchmark evidence", () => {
     });
   });
 
-  test("loads no benchmarks when the gate is bypassed", async () => {
+  test("reports unavailable benchmarks without invoking a bypassed gate", async () => {
     const throwingFs = {
       stat: async (): Promise<never> => {
-        throw new Error("benchmark loading is disabled on this path");
+        throw new Error("benchmark data is unavailable in this fixture");
       },
       read: async (): Promise<never> => {
-        throw new Error("benchmark loading is disabled on this path");
+        throw new Error("benchmark data is unavailable in this fixture");
       },
     };
     const storeOptions = { env: {}, fs: throwingFs };
@@ -1607,9 +1643,12 @@ describe("runAdvisor benchmark evidence", () => {
       config: baseConfig(),
     });
     expect(selfText).toContain("already the advisor model");
-    expect(metricRecords().every((row) => row.benchmarks === undefined)).toBe(
-      true,
-    );
+    const rows = metricRecords();
+    expect(rows).toHaveLength(3);
+    expect(
+      rows.slice(0, 2).every((row) => row.benchmarks?.source === "unavailable"),
+    ).toBe(true);
+    expect(rows[2]?.benchmarks).toBeUndefined();
   });
 
   test("observes a refresh on the next invocation", async () => {
@@ -1716,6 +1755,215 @@ describe("runAdvisor benchmark evidence", () => {
       source: "user",
       finalEffort: "xhigh",
       finalMatch: "matched",
+    });
+  });
+
+  test("skips before TypeSafe and generation when the advisor advantage is below seven", async () => {
+    const written = writeBenchmarkFiles({
+      requesterCoding: 60,
+      advisorCoding: 80,
+      requesterIntelligence: 62,
+      advisorIntelligence: 68.9,
+      requesterVariant: "high",
+    });
+    setSessionModel("ses_fixture", {
+      providerID: "meta",
+      id: "muse-spark-1.3",
+      variant: "high",
+    });
+    const seams = benchmarkSeams(written);
+    const { client, calls } = stubGate(gateResponse(0.9));
+    const { runtime, generated, counts } = runtimeWith({ gateClient: client });
+    runtime.__advisorTest!.benchmarkStoreOptions = seams.storeOptions;
+
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "review",
+      trigger: "pre_complete",
+      question: "Review this consequential change",
+      config: baseConfig({ benchmarks: seams.config }),
+    });
+
+    expect(text).toContain("advisor consultation skipped (benchmark)");
+    expect(text).toContain("6.9");
+    expect(text).toContain("7");
+    expect(calls).toHaveLength(0);
+    expect(generated).toHaveLength(0);
+    expect(counts.sessionCreate).toBe(0);
+    const row = metricRecords()[0]!;
+    expect(row.outcome).toBe("skipped_benchmark");
+    expect(row.gate).toBeUndefined();
+    expect(row.benchmarks).toMatchObject({
+      source: "user",
+      minimumAdvisorAdvantage: 7,
+      finalEffort: null,
+      finalMatch: null,
+    });
+    expect(row.benchmarks.intelligenceAdvantage).toBeCloseTo(6.9, 10);
+  });
+
+  test("applies the benchmark skip when TypeSafe is disabled", async () => {
+    const written = writeBenchmarkFiles({
+      requesterCoding: 60,
+      advisorCoding: 80,
+      requesterIntelligence: 62,
+      advisorIntelligence: 58,
+      requesterVariant: "high",
+    });
+    setSessionModel("ses_fixture", {
+      providerID: "meta",
+      id: "muse-spark-1.3",
+      variant: "high",
+    });
+    const seams = benchmarkSeams(written);
+    const { client, calls } = stubGate(gateResponse(0.9));
+    const { runtime, generated } = runtimeWith({ gateClient: client });
+    runtime.__advisorTest!.benchmarkStoreOptions = seams.storeOptions;
+
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "general",
+      question: "Anything",
+      config: baseConfig({
+        benchmarks: seams.config,
+        typesafeSource: { disabled: true },
+        typesafe: { enabled: false, settings: null, keyPresent: true },
+        typesafeSettings: null,
+      }),
+    });
+
+    expect(text).toContain("advisor consultation skipped (benchmark)");
+    expect(text).toContain("-4");
+    expect(calls).toHaveLength(0);
+    expect(generated).toHaveLength(0);
+    expect(metricRecords()[0]?.outcome).toBe("skipped_benchmark");
+  });
+
+  test("continues through Jev at an exact seven-point advantage", async () => {
+    const written = writeBenchmarkFiles({
+      requesterCoding: 60,
+      advisorCoding: 80,
+      requesterIntelligence: 62,
+      advisorIntelligence: 69,
+      requesterVariant: "high",
+    });
+    setSessionModel("ses_fixture", {
+      providerID: "meta",
+      id: "muse-spark-1.3",
+      variant: "high",
+    });
+    const seams = benchmarkSeams(written);
+    const { client, calls } = stubGate(gateResponse(0.9));
+    const { runtime, generated } = runtimeWith({ gateClient: client });
+    runtime.__advisorTest!.benchmarkStoreOptions = seams.storeOptions;
+
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "review",
+      question: "Review this consequential change",
+      config: baseConfig({ benchmarks: seams.config }),
+    });
+
+    expect(text).toContain("advisor answer");
+    expect(calls).toHaveLength(1);
+    expect(generated).toHaveLength(1);
+    expect(metricRecords()[0]).toMatchObject({
+      outcome: "advisor_response",
+      benchmarks: {
+        intelligenceAdvantage: 7,
+        minimumAdvisorAdvantage: 7,
+      },
+    });
+  });
+
+  test("falls through to Jev when the requester effort is unknown", async () => {
+    const written = writeBenchmarkFiles({
+      requesterCoding: 60,
+      advisorCoding: 80,
+      requesterIntelligence: 62,
+      advisorIntelligence: 68,
+    });
+    const seams = benchmarkSeams(written);
+    const { client, calls } = stubGate(gateResponse(0.9));
+    const { runtime, generated } = runtimeWith({ gateClient: client });
+    runtime.__advisorTest!.benchmarkStoreOptions = seams.storeOptions;
+
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "review",
+      question: "Review this consequential change",
+      config: baseConfig({ benchmarks: seams.config }),
+    });
+
+    expect(text).toContain("advisor answer");
+    expect(calls).toHaveLength(1);
+    expect(generated).toHaveLength(1);
+    expect(metricRecords()[0]?.outcome).toBe("advisor_response");
+  });
+
+  test("does not use an unsupported configured advisor variant to skip with TypeSafe disabled", async () => {
+    const written = writeUnsupportedVariantBenchmarkFiles({
+      unsupportedAdvisorIntelligence: 61,
+      defaultAdvisorIntelligence: 70,
+    });
+    const seams = benchmarkSeams(written);
+    const { runtime, generated } = runtimeWith({});
+    onlyHighAdvisor(runtime);
+    runtime.__advisorTest!.benchmarkStoreOptions = seams.storeOptions;
+
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "general",
+      question: "Anything",
+      config: baseConfig({
+        benchmarks: seams.config,
+        typesafeSource: { disabled: true },
+        typesafe: { enabled: false, settings: null, keyPresent: true },
+        typesafeSettings: null,
+      }),
+    });
+
+    expect(text).toContain("advisor answer");
+    expect(generated).toHaveLength(1);
+    expect(metricRecords()[0]).toMatchObject({
+      outcome: "advisor_response",
+      benchmarks: { intelligenceAdvantage: 10 },
+    });
+  });
+
+  test("uses the actual default advisor variant for a benchmark skip with TypeSafe disabled", async () => {
+    const written = writeUnsupportedVariantBenchmarkFiles({
+      unsupportedAdvisorIntelligence: 90,
+      defaultAdvisorIntelligence: 65,
+    });
+    const seams = benchmarkSeams(written);
+    const { runtime, generated } = runtimeWith({});
+    onlyHighAdvisor(runtime);
+    runtime.__advisorTest!.benchmarkStoreOptions = seams.storeOptions;
+
+    const text = await runAdvisor({
+      runtime,
+      sessionId: "ses_fixture",
+      mode: "general",
+      question: "Anything",
+      config: baseConfig({
+        benchmarks: seams.config,
+        typesafeSource: { disabled: true },
+        typesafe: { enabled: false, settings: null, keyPresent: true },
+        typesafeSettings: null,
+      }),
+    });
+
+    expect(text).toContain("advisor consultation skipped (benchmark)");
+    expect(generated).toHaveLength(0);
+    expect(metricRecords()[0]).toMatchObject({
+      outcome: "skipped_benchmark",
+      benchmarks: { intelligenceAdvantage: 5 },
     });
   });
 });

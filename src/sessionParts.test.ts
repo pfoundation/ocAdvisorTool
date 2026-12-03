@@ -371,6 +371,19 @@ describe("advisor transcript on OpenCode 2.4 storage", () => {
         dbPath,
         metricsPath: join(dir, "metrics.jsonl"),
         sessionDirectory: join(dir, "advisor-session"),
+        // Transcript tests must not depend on the host's current benchmark
+        // snapshot now that the prefilter also runs with TypeSafe disabled.
+        benchmarkStoreOptions: {
+          env: {
+            OCADVISOR_BENCHMARKS_PATH: join(dir, "missing-snapshot.json"),
+            OCADVISOR_BENCHMARK_MAPPINGS_PATH: join(
+              dir,
+              "missing-mappings.json",
+            ),
+          },
+          seedSnapshotPath: join(dir, "missing-seed-snapshot.json"),
+          seedMappingsPath: join(dir, "missing-seed-mappings.json"),
+        },
       },
     };
   }

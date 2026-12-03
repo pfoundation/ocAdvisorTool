@@ -9,7 +9,10 @@ import {
   resolveBenchmarkPaths,
 } from "./benchmarkConfig.js";
 import {
+  MIN_ADVISOR_INTELLIGENCE_ADVANTAGE,
+  advisorIntelligenceAdvantage,
   buildBenchmarkEvidence,
+  shouldSkipForBenchmarkAdvantage,
   type EvidenceBenchmarks,
   type EvidenceModels,
 } from "./benchmarkEvidence.js";
@@ -21,8 +24,6 @@ import {
   type BenchmarkView,
 } from "./benchmarkStore.js";
 import {
-  isFableModel,
-  isGemini4NeonModel,
   normalizeModelID,
   resolveAdvisorProfile,
   resolveRequesterProfile,
@@ -72,10 +73,6 @@ const AGENT_EFFORT_DEFAULTS = ["high", "xhigh", "max"];
 // classifier never depends on the model name.
 const SELF_CONSULT_PREFIX =
   "advisor is disabled: the current model is already the advisor model";
-// Prefix of the built-in Fable-family notice; history parsing matches it.
-const FABLE_DISABLED_PREFIX = "advisor is disabled (Fable):";
-// Prefix of the built-in Gemini 4 Neon notice; history parsing matches it.
-const GEMINI_4_NEON_DISABLED_PREFIX = "advisor is disabled (Gemini 4 Neon):";
 
 // The advisor model is configurable via plugin options in opencode.json
 // (`{ "package": "...", "options": { "model": "anthropic/claude-fable-5-2#xhigh" } }`)
@@ -471,9 +468,9 @@ type AdvisorTrigger = (typeof ADVISOR_TRIGGERS)[number];
 type AdvisorOutcome =
   | "advisor_response"
   | "skipped_self"
-  | "skipped_fable"
   | "skipped_model"
   | "skipped_typesafe"
+  | "skipped_benchmark"
   | "error"
   | "no_transcript"
   | "no_session";
@@ -532,6 +529,8 @@ interface BenchmarkMetricsSummary {
   requesterMatch: MatchStatus | null;
   advisorPolicy: string | null;
   advisorMatch: MatchStatus | null;
+  intelligenceAdvantage: number | null;
+  minimumAdvisorAdvantage: number;
   finalEffort: string | null;
   finalMatch: MatchStatus | null;
 }
@@ -715,7 +714,7 @@ function isAdvisorModel(
 }
 
 type AdvisorDisabledReason = {
-  outcome: "skipped_self" | "skipped_fable" | "skipped_model";
+  outcome: "skipped_self" | "skipped_model";
   message: string;
 };
 
@@ -740,24 +739,6 @@ function advisorDisabledReason(
   }
   const provider = model?.providerID || model?.provider;
   const id = model?.id || model?.modelID;
-  // Built in and independent of the configured advisor: Fable callers on
-  // any route, version, or effort never see or invoke the advisor.
-  if (id && isFableModel(String(id))) {
-    const ref = provider ? `${provider}/${id}` : String(id);
-    return {
-      outcome: "skipped_fable",
-      message: `${FABLE_DISABLED_PREFIX} ${ref} cannot consult the advisor.`,
-    };
-  }
-  // Built in and independent of the configured advisor: Gemini 4 Neon callers
-  // on any route, tag, or effort never see or invoke the advisor.
-  if (id && isGemini4NeonModel(String(id))) {
-    const ref = provider ? `${provider}/${id}` : String(id);
-    return {
-      outcome: "skipped_model",
-      message: `${GEMINI_4_NEON_DISABLED_PREFIX} ${ref} cannot consult the advisor.`,
-    };
-  }
   if (!provider || !id) return null;
   const ref = `${provider}/${id}`;
   if (!config.disabledForModels.includes(ref)) return null;
@@ -2347,6 +2328,8 @@ function summarizeBenchmarkEvidence(
           ? `candidates:${policy.candidates.join(",")}>${policy.fallback ?? "none"}`
           : `fixed:${policy.effort ?? "none"}`,
     advisorMatch: evidence.benchmarks.advisorDefaultMatch.status,
+    intelligenceAdvantage: advisorIntelligenceAdvantage(evidence.benchmarks),
+    minimumAdvisorAdvantage: MIN_ADVISOR_INTELLIGENCE_ADVANTAGE,
     finalEffort,
     finalMatch,
   };
@@ -2492,18 +2475,20 @@ async function runAdvisor(opts: {
     try {
       requestedEffort = resolveRequestedEffort(config, opts.effort);
 
-      // Optional TypeSafe preflight: one bounded request decides whether this
-      // consultation is worth the expensive generation and, when the caller
-      // did not pin an effort, which supported effort fits. Gate failures
-      // fall back to the ordinary behavior and never fail the call.
+      // Resolve the advisor effort policy before either screening layer. The
+      // benchmark prefilter uses the caller's pinned effort, or the configured
+      // default/fallback when Jev may select an effort later.
+      const typeSafeEnabled =
+        config.typesafe.keyPresent && !config.typesafeSource.disabled;
       let gateDecision: GateDecision | null = null;
       let advisorProfile: AdvisorProfile | null = null;
-      if (config.typesafe.keyPresent && !config.typesafeSource.disabled) {
-        const catalogModel = await findAdvisorCatalogModel(
-          opts.runtime as V2PluginContext,
-          config,
-        );
-        const supportedEfforts = resolveSupportedEfforts(catalogModel, config);
+      let supportedEfforts: string[] = [];
+      const catalogModel = await findAdvisorCatalogModel(
+        opts.runtime as V2PluginContext,
+        config,
+      );
+      if (typeSafeEnabled) {
+        supportedEfforts = resolveSupportedEfforts(catalogModel, config);
         advisorProfile = resolveAdvisorProfile({
           providerID: config.provider,
           modelID: config.model,
@@ -2514,13 +2499,75 @@ async function runAdvisor(opts: {
             resolveAdvisorVariant(catalogModel, config) ??
             null,
         });
-        const gateSettings = config.typesafe.settings ?? TYPESAFE_DEFAULTS;
-        benchmarkLoaded = await loadBenchmarkEvidence(
-          opts.runtime,
-          config,
-          requesterProfile,
-          advisorProfile,
+      }
+
+      advisorProfile ??= resolveAdvisorProfile({
+        providerID: config.provider,
+        modelID: config.model,
+        requestedEffort,
+        supportedEfforts: [],
+        defaultEffort: resolveAdvisorVariant(catalogModel, config) ?? null,
+      });
+      opts.runtime?.__advisorTest?.profileSink?.({
+        requester: requesterProfile,
+        advisor: advisorProfile,
+      });
+
+      // The score rule is deterministic and applies with or without TypeSafe.
+      // Missing or incomparable evidence falls through to the ordinary gate.
+      benchmarkLoaded = await loadBenchmarkEvidence(
+        opts.runtime,
+        config,
+        requesterProfile,
+        advisorProfile,
+      );
+      if (
+        // A null requester variant conflates an unset effort with an unknown
+        // one. Fail open rather than auto-skipping from an ambiguous match.
+        requesterProfile.variant !== null &&
+        shouldSkipForBenchmarkAdvantage(
+          benchmarkLoaded?.evidence.benchmarks ?? null,
+        )
+      ) {
+        const advantage = advisorIntelligenceAdvantage(
+          benchmarkLoaded!.evidence.benchmarks,
+        )!;
+        const latencyMs = Date.now() - started;
+        await logAdvisorMetrics(opts.runtime, {
+          ts: new Date().toISOString(),
+          sessionId,
+          callerModel,
+          callerAgent,
+          directory,
+          mode,
+          trigger,
+          questionChars,
+          effort: null,
+          outcome: "skipped_benchmark",
+          errorType: null,
+          latencyMs,
+          inputTokens: null,
+          outputTokens: null,
+          transcriptChars: transcript.length,
+          priorConsultations: prior.count,
+          via: "opencode-session",
+          benchmarks: summarizeBenchmarkEvidence(benchmarkLoaded, null),
+        });
+        console.log(
+          `[advisor] session=${sessionId} mode=${mode} trigger=${trigger} outcome=skipped_benchmark advantage=${advantage} latencyMs=${latencyMs}`,
         );
+        return (
+          `advisor consultation skipped (benchmark): the advisor's Artificial Analysis Intelligence Index advantage is ${advantage} points, below the required ${MIN_ADVISOR_INTELLIGENCE_ADVANTAGE}. ` +
+          `No advisor consultation is needed for this model pairing. Do not retry unless the model, effort, or benchmark data changes.`
+        );
+      }
+
+      // Optional TypeSafe preflight: one bounded request decides whether this
+      // consultation is worth the expensive generation and, when the caller
+      // did not pin an effort, which supported effort fits. Gate failures
+      // fall back to the ordinary behavior and never fail the call.
+      if (typeSafeEnabled) {
+        const gateSettings = config.typesafe.settings ?? TYPESAFE_DEFAULTS;
         gateDecision = await runTypeSafeGate({
           state: buildDecisionState(db, sessionId, {
             question: opts.question ?? null,
@@ -2556,21 +2603,6 @@ async function runAdvisor(opts: {
         });
         gateRecord = gateRecordFrom(gateDecision);
       }
-
-      // Profiles resolve for every consultation: with discovery the advisor
-      // policy reflects live variants, otherwise it fixes to the configured
-      // effort (or the caller's pin).
-      advisorProfile ??= resolveAdvisorProfile({
-        providerID: config.provider,
-        modelID: config.model,
-        requestedEffort,
-        supportedEfforts: [],
-        defaultEffort: config.variant ?? null,
-      });
-      opts.runtime?.__advisorTest?.profileSink?.({
-        requester: requesterProfile,
-        advisor: advisorProfile,
-      });
 
       if (gateDecision?.status === "skip") {
         const latencyMs = Date.now() - started;
@@ -2769,7 +2801,7 @@ export async function setupOcAdvisorV2(
         if (!event.tools) return;
         // `event.tools` lists the direct tools available to this request.
         // OpenCode drops entries a hook adds for tools it did not register,
-        // so the hook can only hide the tool (advisor-model, Fable, Gemini 4 Neon, or opted-out sessions),
+        // so the hook can only hide the tool (advisor-model or opted-out sessions),
         // never add it. The checkpoint instruction is injected only when
         // the tool is actually available, e.g. not when a permission rule
         // removed it.

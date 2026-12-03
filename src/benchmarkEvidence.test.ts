@@ -1,5 +1,10 @@
 import { describe, expect, test } from "bun:test";
-import { buildBenchmarkEvidence } from "./benchmarkEvidence";
+import {
+  MIN_ADVISOR_INTELLIGENCE_ADVANTAGE,
+  advisorIntelligenceAdvantage,
+  buildBenchmarkEvidence,
+  shouldSkipForBenchmarkAdvantage,
+} from "./benchmarkEvidence";
 import {
   createBenchmarkMatcher,
   type BenchmarkMatcher,
@@ -325,5 +330,65 @@ describe("buildBenchmarkEvidence", () => {
     expect(
       evidence.benchmarks.comparisons[0]?.advisorMinusRequester,
     ).toBeNull();
+  });
+});
+
+describe("benchmark advisor advantage policy", () => {
+  function evidenceWithAdvantage(advantage: number | null, comparable = true) {
+    const { benchmarks } = buildBenchmarkEvidence({
+      requester: requester(),
+      advisor: advisor(),
+      view: testView(syntheticSnapshot(), [
+        binding("requester-model", "high", AA_REQUESTER),
+        binding("advisor-model", "xhigh", AA_ADVISOR),
+      ]),
+    });
+    return {
+      ...benchmarks,
+      comparisons: benchmarks.comparisons.map((comparison) =>
+        comparison.key === "artificial_analysis_intelligence_index"
+          ? {
+              ...comparison,
+              advisorMinusRequester: advantage,
+              comparable,
+              reason: comparable ? null : ("effort_mismatch" as const),
+            }
+          : comparison,
+      ),
+    };
+  }
+
+  test("skips only when the advisor's Intelligence Index advantage is below seven", () => {
+    expect(MIN_ADVISOR_INTELLIGENCE_ADVANTAGE).toBe(7);
+    for (const advantage of [-20, 0, 6.9]) {
+      const evidence = evidenceWithAdvantage(advantage);
+      expect(advisorIntelligenceAdvantage(evidence)).toBe(advantage);
+      expect(shouldSkipForBenchmarkAdvantage(evidence)).toBe(true);
+    }
+    for (const advantage of [7, 7.1, 20]) {
+      expect(
+        shouldSkipForBenchmarkAdvantage(evidenceWithAdvantage(advantage)),
+      ).toBe(false);
+    }
+  });
+
+  test("does not let floating-point subtraction skip an exact seven-point advantage", () => {
+    const advantage = 8.03 - 1.03;
+    expect(advantage).toBeLessThan(7);
+    expect(
+      shouldSkipForBenchmarkAdvantage(evidenceWithAdvantage(advantage)),
+    ).toBe(false);
+  });
+
+  test("falls through when Intelligence Index evidence is missing or incomparable", () => {
+    expect(advisorIntelligenceAdvantage(null)).toBeNull();
+    expect(shouldSkipForBenchmarkAdvantage(null)).toBe(false);
+    for (const evidence of [
+      evidenceWithAdvantage(null),
+      evidenceWithAdvantage(6, false),
+    ]) {
+      expect(advisorIntelligenceAdvantage(evidence)).toBeNull();
+      expect(shouldSkipForBenchmarkAdvantage(evidence)).toBe(false);
+    }
   });
 });
