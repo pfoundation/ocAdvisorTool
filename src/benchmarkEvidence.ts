@@ -16,6 +16,10 @@ import type { BenchmarkView } from "./benchmarkStore.js";
 import type { AdvisorProfile, RequesterProfile } from "./modelProfiles.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
+const INTELLIGENCE_INDEX_KEY = "artificial_analysis_intelligence_index";
+const ADVANTAGE_COMPARISON_TOLERANCE = 1e-9;
+
+export const MIN_ADVISOR_INTELLIGENCE_ADVANTAGE = 7;
 
 export interface CompactMatch {
   status: MatchStatus;
@@ -72,6 +76,34 @@ function defaultEffort(advisor: AdvisorProfile): string | null {
     case "fixed":
       return advisor.policy.effort;
   }
+}
+
+// Only a strictly comparable Intelligence Index delta can settle the
+// consultation without Jev. Other metrics use different scales and never
+// substitute for missing Intelligence Index evidence.
+export function advisorIntelligenceAdvantage(
+  benchmarks: EvidenceBenchmarks | null | undefined,
+): number | null {
+  const comparison = benchmarks?.comparisons.find(
+    (entry) => entry.key === INTELLIGENCE_INDEX_KEY && entry.comparable,
+  );
+  const advantage = comparison?.advisorMinusRequester;
+  return typeof advantage === "number" && Number.isFinite(advantage)
+    ? advantage
+    : null;
+}
+
+export function shouldSkipForBenchmarkAdvantage(
+  benchmarks: EvidenceBenchmarks | null | undefined,
+): boolean {
+  const advantage = advisorIntelligenceAdvantage(benchmarks);
+  // Published scores are decimal values; tolerate subtraction noise so a
+  // mathematical seven-point gap does not become 6.999999999999993.
+  return (
+    advantage !== null &&
+    advantage + ADVANTAGE_COMPARISON_TOLERANCE <
+      MIN_ADVISOR_INTELLIGENCE_ADVANTAGE
+  );
 }
 
 export function buildBenchmarkEvidence(input: {

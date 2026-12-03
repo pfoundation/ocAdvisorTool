@@ -1,8 +1,9 @@
 # ocAdvisor
 
 OpenCode V2 plugin: consult Claude Fable 5.2 as a senior advisor with your
-full session transcript (including parent sessions for subagents). Claude
-Fable and Gemini 4 Neon sessions never see or invoke the advisor.
+full session transcript (including parent sessions for subagents). Sessions
+already running the configured advisor model cannot consult themselves; all
+other caller model families use the same benchmark and TypeSafe screening.
 
 ## Installation
 
@@ -149,22 +150,10 @@ calls return a disabled notice. Point the advisor at a different model and
 the guard follows it; list a model in `disabledForModels` to exclude callers
 that are not the advisor model.
 
-Claude Fable callers are always excluded, independent of the configured
-advisor and of `disabledForModels`: any model id whose last path segment
-starts with `claude-fable-` (Fable 5, 5.1, 5.2, later versions and
-`claude-fable-latest`, on any provider route and at any effort) has the tool
-hidden, and direct calls return
-`advisor is disabled (Fable): <provider/model> cannot consult the advisor.`
-The configured advisor model itself still reports the self-consultation
-notice. Other models, including Claude Opus 5.5, can use the advisor.
-
-Gemini 4 Neon callers are also always excluded, independent of the configured
-advisor and of `disabledForModels`: any model id whose last path segment is
-`gemini-4-neon` or starts with `gemini-4-neon-` (on any provider route and at
-any effort) has the tool hidden, and direct calls return
-`advisor is disabled (Gemini 4 Neon): <provider/model> cannot consult the advisor.`
-with outcome `skipped_model`. Other Gemini 4 models (`gemini-4-hydrogen`,
-`gemini-4-carbon`, `gemini-4-argon`) remain eligible.
+There are no built-in caller-family exclusions. Sonnet, Opus, Astra, Fable,
+Neon, and other models all follow the same invocation policy. The configured
+advisor model itself still reports the self-consultation notice, and an
+operator can still use `disabledForModels` for an explicit custom opt-out.
 
 ## Usage policy (what agents are told)
 
@@ -193,25 +182,31 @@ Rules enforced by the tool description and an injected session instruction:
   counter-evidence. Clear factual corrections do not need another
   confirmation call.
 - The tool is hidden in sessions already running the advisor model (any
-  route, any effort), in Claude Fable and Gemini 4 Neon sessions, and in
-  sessions whose caller model is listed in `disabledForModels`. Direct calls there return a disabled notice and do
-  not run TypeSafe screening or advisor generation. Eligibility is
+  route, any effort) and in sessions whose caller model is listed in
+  `disabledForModels`. Direct calls there return a disabled notice and do not
+  load benchmarks, run TypeSafe screening, or generate advice. Eligibility is
   reevaluated per request, so switching models mid-session takes effect
   immediately; a child session uses its own model, not the parent's.
 - When the `agentEffort` plugin option is enabled, an optional `effort`
   argument selects the reasoning effort for that consultation.
-- When TypeSafe screening is active, a clearly unnecessary consultation
-  returns a skip notice instead of advice, and an omitted effort may be
-  chosen automatically. When model-capability evidence is available, it is
-  weighed as context, not as a rule: a strong requester can still benefit
-  from independent review and a weak requester still needs no advice for
-  trivial work.
+- Before TypeSafe screening, a strictly comparable Artificial Analysis
+  Intelligence Index advantage below 7 points (`advisor - requester`) returns
+  a benchmark skip instead of advice. Negative advantages also skip; exactly
+  7 proceeds. This deterministic rule applies even when TypeSafe is disabled.
+  Missing, unmapped, or effort-incomparable scores and unknown requester
+  effort fall through to normal screening rather than causing a skip.
+- When TypeSafe screening is active, a clearly unnecessary consultation that
+  reaches it returns a skip notice instead of advice, and an omitted effort
+  may be chosen automatically. Benchmarks still inform substantive decisions,
+  but Jev never sees consultations already settled by the seven-point rule.
 
 ## TypeSafe screening (optional)
 
 When `TYPESAFE_API_KEY` is available to the OpenCode server process, the
 plugin can screen each consultation before paying for advisor generation.
-One [TypeSafe](https://docs.typesafe.ai) System One request asks whether an
+The deterministic benchmark prefilter runs first; TypeSafe handles only calls
+that were not settled by that rule. One
+[TypeSafe](https://docs.typesafe.ai) System One request asks whether an
 independent advisor would materially help at this point and — when the caller
 did not pin an effort — which allowed effort fits. Only a clearly low need
 probability skips generation; uncertain judgments preserve the consultation,
@@ -305,12 +300,17 @@ What the gate receives, in the same single TypeSafe request:
   cannot be strictly compared carry an explicit `reason` (`effort_mismatch`,
   `effort_unknown`, `missing_requester`, …) and no delta.
 
-Policy rule baked into the gate instructions: scores estimate comparative
-capability, not certainty about the task. A strong requester can still benefit
-from independent review or a fresh perspective when stuck, and a weaker
-requester still needs no advice for trivial work. Unknown, mismatched, or
-stale data is uncertainty — never evidence against consultation. No
-automatic skip is ever derived from scores alone.
+A deterministic policy runs before the gate: when the Intelligence Index
+comparison is strictly comparable and the advisor's advantage is below 7
+points, the call returns `advisor consultation skipped (benchmark)` without a
+TypeSafe or advisor request. Exactly 7 proceeds; negative advantages skip.
+The comparison uses the caller's pinned advisor effort when present, or the
+catalog-validated configured default/fallback effort otherwise. An unknown
+requester effort, and unknown, mismatched, or missing scores, fall through to
+normal TypeSafe screening (or directly to generation when TypeSafe is
+disabled). Stale snapshot metadata remains visible as
+context. Jev's separate material-value instructions apply only to calls that
+pass or cannot be evaluated by this prefilter.
 
 ### Refreshing data between releases
 
@@ -486,9 +486,9 @@ The equivalent environment variable is
   TUI. As a direct tool, the TUI's tool log shows the call's `mode`,
   `trigger`, and `question` fields followed by `output:` with the answer.
   Direct calls also avoid Code Mode's output-size truncation. The `context`
-  hook can only hide the tool (advisor-model sessions, Claude Fable and
-  Gemini 4 Neon sessions, and `disabledForModels` callers), never add one, and the selective-use instruction is injected
-  only when the tool is available to the request.
+  hook can only hide the tool (advisor-model sessions and
+  `disabledForModels` callers), never add one, and the selective-use
+  instruction is injected only when the tool is available to the request.
 - Before each consultation it checks OpenCode for support of the configured
   advisor model: the provider is enabled (`provider.get`), the model is
   available (`model.list`, configured variant when listed), and a connection
@@ -497,11 +497,12 @@ The equivalent environment variable is
   provider is `anthropic` and its route is unavailable, the check runs once
   more against the `opencode` gateway for the same model before failing.
 - Benchmark snapshots and mapping overrides are read through one cached
-  store per process. Before each gate-enabled consultation the store
-  re-stats both files and reloads only when their identity changed, so CLI
-  refreshes land on the next call without a restart; invalid replacements
-  keep the last good data and unmatched scenarios report explicit coverage
-  instead of guessing.
+  store per process. Before each eligible consultation the store re-stats
+  both files and reloads only when their identity changed, so CLI refreshes
+  land on the next call without a restart; invalid replacements keep the last
+  good data and unmatched scenarios report explicit coverage instead of
+  guessing. This lookup supports the benchmark prefilter even when TypeSafe
+  is disabled.
 - Consultations run as transient generations on a dedicated, reusable
   `advisor` session pinned to the configured model (default
   `anthropic/claude-fable-5-2#xhigh`) via `session.create` +
@@ -540,36 +541,40 @@ The equivalent environment variable is
   what is new since then.
 - Real failures (provider/model/connection issues, missing
   transcript/session) throw so OpenCode records them as errors instead of
-  silent `completed` results. Self, Fable, Gemini 4 Neon, and configured-model skips still return
-  a disabled notice without TypeSafe or advisor requests.
+  silent `completed` results. Self and configured-model skips return a
+  disabled notice without benchmark, TypeSafe, or advisor requests. Benchmark
+  and TypeSafe skips return their respective consultation notices without
+  advisor generation.
 
 ## Metrics
 
 Every invocation appends one JSON line to
 `~/.local/share/opencode/ocAdvisor-metrics.jsonl` with timestamp, session,
 caller model/agent, mode, trigger, effective effort, outcome (`advisor_response`,
-`skipped_self`, `skipped_fable`, `skipped_model`, `skipped_typesafe`, `error`, `no_transcript`,
-`no_session`), error type
+`skipped_self`, `skipped_fable`, `skipped_model`, `skipped_typesafe`,
+`skipped_benchmark`, `error`, `no_transcript`, `no_session`), error type
 (`provider_unavailable`, `model_unavailable`, `invalid_effort`, `auth`, …), latency,
 transcript size, prior-consultation count, and transport (`via`).
 Token usage is `null`: OpenCode generation returns text only.
 Logging is best-effort and never breaks a call.
 Generated responses also record `advisorProvider`, the route that served
 them (`opencode` when the Anthropic fallback fired).
-`skipped_fable` marks the built-in Claude Fable block. Rows written before
-the Opus 5.5 advisor change also used `skipped_fable` for self-consultation
-skips; self-consultation rows now use `skipped_self`.
-When the tool is hidden for the request, there is no invocation and no
-metrics row. A direct call that still reaches the executor for an excluded
-caller (built-in Gemini 4 Neon block or `disabledForModels`) records one
-`skipped_model` line and no TypeSafe gate field.
+`skipped_fable` marks the former built-in Claude Fable block in historical
+rows. Rows written before the Opus 5.5 advisor change also used
+`skipped_fable` for self-consultation skips; self-consultation rows now use
+`skipped_self`. When the tool is hidden for the request, there is no
+invocation and no metrics row. A direct call that still reaches the executor
+for a `disabledForModels` caller records one `skipped_model` line and no
+TypeSafe gate field.
 
-Gate-enabled calls also carry a compact `benchmarks` object: snapshot source
+Eligible calls also carry a compact `benchmarks` object: snapshot source
 (`user`/`seed`/`unavailable`), content hash, fetch time, hash-verified flag,
 requester identity plus match status, advisor effort policy, the default
-match, and — once generation runs — the final effort and its match. Rows
-from before this feature simply lack the field; the report treats it as
-optional and summarizes benchmark coverage when present.
+match, the comparable Intelligence Index advantage, the 7-point minimum, and
+— once generation runs — the final effort and its match. Benchmark skips omit
+`gate` because no TypeSafe request occurred. Rows from before this feature
+simply lack these fields; the report treats them as optional and summarizes
+benchmark coverage when present.
 
 ## Activation
 
@@ -626,13 +631,18 @@ shipped in the npm package.
 ## Gate evaluation
 
 `bun src/typesafeGate.eval.ts [--model jev-1.13.0]` runs labeled cases from
-`src/fixtures/typesafeGate.cases.json` against the gate and prints per-case
+`src/fixtures/typesafeGate.cases.json` directly against the Jev gate and
+prints per-case
 decisions plus false-skip, unnecessary-proceed, fallback, latency, token, and
 cost figures. Cases may carry synthetic benchmark profiles (fake model IDs
 and scores) that exercise the full evidence wire format without touching real
 snapshot files; the fixture file says so explicitly. It requires
 `TYPESAFE_API_KEY` in the process environment and calls TypeSafe only — never
 the advisor model. Neither the script nor its fixtures are published.
+
+The harness calls `runTypeSafeGate` directly and does not apply `runAdvisor`'s
+benchmark prefilter. The results below therefore calibrate Jev's material-value
+screening only; production may auto-skip a low-advantage case before Jev.
 
 Initial run (2026-09-19, `jev-1.13.0`, six cases, 4,240 input tokens,
 ≈$0.00018): no false skips on must-consult cases, no fallbacks, latency

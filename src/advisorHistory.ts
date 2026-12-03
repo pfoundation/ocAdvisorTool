@@ -5,13 +5,13 @@
 // call now carries:
 //
 // - `generation`: what the plugin recorded — a generated advisor response, a
-//   self/model/TypeSafe skip notice, or a real failure. "unknown" means the
+//   self/model/benchmark/TypeSafe skip notice, or a real failure. "unknown" means the
 //   tool completed without visible output.
 // - `caller`: what the tool entry recorded. An `error` entry can still have
 //   produced advice (for example the caller was interrupted while the plugin
 //   generated), so the two views stay separate instead of being summed.
 //
-// `skipped_fable` covers the built-in Fable-family block
+// Legacy `skipped_fable` covers the former built-in Fable-family block
 // ("advisor is disabled (Fable): ...") and the older notice from when the
 // self-consultation guard was keyed to Fable. Self-consultation rows use
 // `skipped_self`.
@@ -24,6 +24,7 @@ export type AdvisorGeneration =
   | "skipped_fable"
   | "skipped_model"
   | "skipped_typesafe"
+  | "skipped_benchmark"
   | "error"
   | "running"
   | "unknown";
@@ -77,6 +78,10 @@ export function isGemini4NeonDisabledNotice(output: string): boolean {
   return output.startsWith("advisor is disabled (Gemini 4 Neon):");
 }
 
+export function isBenchmarkSkipNotice(output: string): boolean {
+  return output.startsWith("advisor consultation skipped (benchmark):");
+}
+
 export function isSkipNotice(output: string): boolean {
   return output.startsWith("advisor consultation skipped");
 }
@@ -118,6 +123,7 @@ function generationFrom(
   }
   if (isSelfConsultNotice(output)) return "skipped_self";
   if (isDisabledNotice(output)) return "skipped_fable";
+  if (isBenchmarkSkipNotice(output)) return "skipped_benchmark";
   if (isSkipNotice(output)) return "skipped_typesafe";
   if (isFailureFooter(output)) return "error";
   return "advisor_response";
@@ -317,7 +323,8 @@ function rank(record: AdvisorCallRecord): number {
     record.generation === "skipped_self" ||
     record.generation === "skipped_fable" ||
     record.generation === "skipped_model" ||
-    record.generation === "skipped_typesafe"
+    record.generation === "skipped_typesafe" ||
+    record.generation === "skipped_benchmark"
   ) {
     score += 1;
   }

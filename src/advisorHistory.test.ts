@@ -142,6 +142,26 @@ describe("queryAdvisorHistory", () => {
     expect(sessionsWithAdvice(history.calls).size).toBe(0);
   });
 
+  test("classifies benchmark skips separately from TypeSafe skips", () => {
+    const db = openFixtureDb();
+    addAssistant(db, "msg_1", "ses_a", START + 1000, [
+      toolBlock("call_1", {
+        status: "completed",
+        input: { mode: "review" },
+        content: [
+          {
+            type: "text",
+            text: "advisor consultation skipped (benchmark): the advisor's Intelligence Index advantage is 6.8 points, below the required 7.",
+          },
+        ],
+        time: { ran: START + 1000 },
+      }),
+    ]);
+    const history = queryAdvisorHistory(db, START, END);
+    expect(countGenerations(history.calls)).toEqual({ skipped_benchmark: 1 });
+    expect(sessionsWithAdvice(history.calls).size).toBe(0);
+  });
+
   test("classifies self-consultation notices apart from legacy Fable skips", () => {
     const db = openFixtureDb();
     addAssistant(db, "msg_1", "ses_a", START + 1000, [
