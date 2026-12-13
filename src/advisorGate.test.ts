@@ -1758,12 +1758,12 @@ describe("runAdvisor benchmark evidence", () => {
     });
   });
 
-  test("skips before TypeSafe and generation when the advisor advantage is below seven", async () => {
+  test("skips before TypeSafe and generation when the advisor advantage is below 10.5", async () => {
     const written = writeBenchmarkFiles({
       requesterCoding: 60,
       advisorCoding: 80,
       requesterIntelligence: 62,
-      advisorIntelligence: 68.9,
+      advisorIntelligence: 72.4,
       requesterVariant: "high",
     });
     setSessionModel("ses_fixture", {
@@ -1786,8 +1786,8 @@ describe("runAdvisor benchmark evidence", () => {
     });
 
     expect(text).toContain("advisor consultation skipped (benchmark)");
-    expect(text).toContain("6.9");
-    expect(text).toContain("7");
+    expect(text).toContain("10.4");
+    expect(text).toContain("10.5");
     expect(calls).toHaveLength(0);
     expect(generated).toHaveLength(0);
     expect(counts.sessionCreate).toBe(0);
@@ -1796,11 +1796,11 @@ describe("runAdvisor benchmark evidence", () => {
     expect(row.gate).toBeUndefined();
     expect(row.benchmarks).toMatchObject({
       source: "user",
-      minimumAdvisorAdvantage: 7,
+      minimumAdvisorAdvantage: 10.5,
       finalEffort: null,
       finalMatch: null,
     });
-    expect(row.benchmarks.intelligenceAdvantage).toBeCloseTo(6.9, 10);
+    expect(row.benchmarks.intelligenceAdvantage).toBeCloseTo(10.4, 10);
   });
 
   test("applies the benchmark skip when TypeSafe is disabled", async () => {
@@ -1841,12 +1841,12 @@ describe("runAdvisor benchmark evidence", () => {
     expect(metricRecords()[0]?.outcome).toBe("skipped_benchmark");
   });
 
-  test("continues through Jev at an exact seven-point advantage", async () => {
+  test("continues through Jev at an exact 10.5-point advantage", async () => {
     const written = writeBenchmarkFiles({
       requesterCoding: 60,
       advisorCoding: 80,
       requesterIntelligence: 62,
-      advisorIntelligence: 69,
+      advisorIntelligence: 72.5,
       requesterVariant: "high",
     });
     setSessionModel("ses_fixture", {
@@ -1873,8 +1873,8 @@ describe("runAdvisor benchmark evidence", () => {
     expect(metricRecords()[0]).toMatchObject({
       outcome: "advisor_response",
       benchmarks: {
-        intelligenceAdvantage: 7,
-        minimumAdvisorAdvantage: 7,
+        intelligenceAdvantage: 10.5,
+        minimumAdvisorAdvantage: 10.5,
       },
     });
   });
@@ -1908,7 +1908,7 @@ describe("runAdvisor benchmark evidence", () => {
   test("does not use an unsupported configured advisor variant to skip with TypeSafe disabled", async () => {
     const written = writeUnsupportedVariantBenchmarkFiles({
       unsupportedAdvisorIntelligence: 61,
-      defaultAdvisorIntelligence: 70,
+      defaultAdvisorIntelligence: 71,
     });
     const seams = benchmarkSeams(written);
     const { runtime, generated } = runtimeWith({});
@@ -1932,7 +1932,7 @@ describe("runAdvisor benchmark evidence", () => {
     expect(generated).toHaveLength(1);
     expect(metricRecords()[0]).toMatchObject({
       outcome: "advisor_response",
-      benchmarks: { intelligenceAdvantage: 10 },
+      benchmarks: { intelligenceAdvantage: 11 },
     });
   });
 

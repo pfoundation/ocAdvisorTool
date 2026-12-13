@@ -190,15 +190,15 @@ Rules enforced by the tool description and an injected session instruction:
 - When the `agentEffort` plugin option is enabled, an optional `effort`
   argument selects the reasoning effort for that consultation.
 - Before TypeSafe screening, a strictly comparable Artificial Analysis
-  Intelligence Index advantage below 7 points (`advisor - requester`) returns
+  Intelligence Index advantage below 10.5 points (`advisor - requester`) returns
   a benchmark skip instead of advice. Negative advantages also skip; exactly
-  7 proceeds. This deterministic rule applies even when TypeSafe is disabled.
+  10.5 proceeds. This deterministic rule applies even when TypeSafe is disabled.
   Missing, unmapped, or effort-incomparable scores and unknown requester
   effort fall through to normal screening rather than causing a skip.
 - When TypeSafe screening is active, a clearly unnecessary consultation that
   reaches it returns a skip notice instead of advice, and an omitted effort
   may be chosen automatically. Benchmarks still inform substantive decisions,
-  but Jev never sees consultations already settled by the seven-point rule.
+  but Jev never sees consultations already settled by the 10.5-point rule.
 
 ## TypeSafe screening (optional)
 
@@ -301,9 +301,9 @@ What the gate receives, in the same single TypeSafe request:
   `effort_unknown`, `missing_requester`, …) and no delta.
 
 A deterministic policy runs before the gate: when the Intelligence Index
-comparison is strictly comparable and the advisor's advantage is below 7
+comparison is strictly comparable and the advisor's advantage is below 10.5
 points, the call returns `advisor consultation skipped (benchmark)` without a
-TypeSafe or advisor request. Exactly 7 proceeds; negative advantages skip.
+TypeSafe or advisor request. Exactly 10.5 proceeds; negative advantages skip.
 The comparison uses the caller's pinned advisor effort when present, or the
 catalog-validated configured default/fallback effort otherwise. An unknown
 requester effort, and unknown, mismatched, or missing scores, fall through to
@@ -570,7 +570,7 @@ TypeSafe gate field.
 Eligible calls also carry a compact `benchmarks` object: snapshot source
 (`user`/`seed`/`unavailable`), content hash, fetch time, hash-verified flag,
 requester identity plus match status, advisor effort policy, the default
-match, the comparable Intelligence Index advantage, the 7-point minimum, and
+match, the comparable Intelligence Index advantage, the 10.5-point minimum, and
 — once generation runs — the final effort and its match. Benchmark skips omit
 `gate` because no TypeSafe request occurred. Rows from before this feature
 simply lack these fields; the report treats them as optional and summarizes

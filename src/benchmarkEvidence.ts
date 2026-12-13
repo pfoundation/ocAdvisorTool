@@ -19,7 +19,7 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const INTELLIGENCE_INDEX_KEY = "artificial_analysis_intelligence_index";
 const ADVANTAGE_COMPARISON_TOLERANCE = 1e-9;
 
-export const MIN_ADVISOR_INTELLIGENCE_ADVANTAGE = 7;
+export const MIN_ADVISOR_INTELLIGENCE_ADVANTAGE = 10.5;
 
 export interface CompactMatch {
   status: MatchStatus;
@@ -98,7 +98,7 @@ export function shouldSkipForBenchmarkAdvantage(
 ): boolean {
   const advantage = advisorIntelligenceAdvantage(benchmarks);
   // Published scores are decimal values; tolerate subtraction noise so a
-  // mathematical seven-point gap does not become 6.999999999999993.
+  // gap exactly at the cutoff still qualifies.
   return (
     advantage !== null &&
     advantage + ADVANTAGE_COMPARISON_TOLERANCE <

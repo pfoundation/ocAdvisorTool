@@ -358,23 +358,23 @@ describe("benchmark advisor advantage policy", () => {
     };
   }
 
-  test("skips only when the advisor's Intelligence Index advantage is below seven", () => {
-    expect(MIN_ADVISOR_INTELLIGENCE_ADVANTAGE).toBe(7);
-    for (const advantage of [-20, 0, 6.9]) {
+  test("skips only when the advisor's Intelligence Index advantage is below 10.5", () => {
+    expect(MIN_ADVISOR_INTELLIGENCE_ADVANTAGE).toBe(10.5);
+    for (const advantage of [-20, 0, 7, 10.4]) {
       const evidence = evidenceWithAdvantage(advantage);
       expect(advisorIntelligenceAdvantage(evidence)).toBe(advantage);
       expect(shouldSkipForBenchmarkAdvantage(evidence)).toBe(true);
     }
-    for (const advantage of [7, 7.1, 20]) {
+    for (const advantage of [10.5, 10.6, 20]) {
       expect(
         shouldSkipForBenchmarkAdvantage(evidenceWithAdvantage(advantage)),
       ).toBe(false);
     }
   });
 
-  test("does not let floating-point subtraction skip an exact seven-point advantage", () => {
-    const advantage = 8.03 - 1.03;
-    expect(advantage).toBeLessThan(7);
+  test("does not let floating-point subtraction skip an exact 10.5-point advantage", () => {
+    const advantage = 20.56 - 10.06;
+    expect(advantage).toBeLessThan(10.5);
     expect(
       shouldSkipForBenchmarkAdvantage(evidenceWithAdvantage(advantage)),
     ).toBe(false);
