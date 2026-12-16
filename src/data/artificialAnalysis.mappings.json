@@ -533,7 +533,7 @@
       "providerID": "deepseek",
       "modelID": "deepseek-v4.1-flash",
       "variant": "max",
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -541,7 +541,7 @@
       "providerID": "deepseek",
       "modelID": "deepseek-v4.1-flash",
       "variant": null,
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -549,7 +549,7 @@
       "providerID": "opencode-go",
       "modelID": "deepseek-v4.1-flash",
       "variant": "max",
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -557,7 +557,7 @@
       "providerID": "opencode-go",
       "modelID": "deepseek-v4.1-flash",
       "variant": null,
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -565,7 +565,7 @@
       "providerID": "opencode",
       "modelID": "deepseek-v4.1-flash",
       "variant": "max",
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -573,7 +573,7 @@
       "providerID": "opencode",
       "modelID": "deepseek-v4.1-flash",
       "variant": null,
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -581,7 +581,7 @@
       "providerID": "vllm",
       "modelID": "deepseek-ai/DeepSeek-V4.1-Flash",
       "variant": "max",
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
@@ -589,7 +589,7 @@
       "providerID": "vllm",
       "modelID": "deepseek-ai/DeepSeek-V4.1-Flash",
       "variant": null,
-      "aaModelID": "dbe7c625-3100-4463-b479-a228c41f75dd",
+      "aaModelID": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
       "evaluatedEffort": "max",
       "evidenceURL": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
