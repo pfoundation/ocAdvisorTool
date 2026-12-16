@@ -3,8 +3,8 @@
   "source": "artificial-analysis",
   "sourceURL": "https://artificialanalysis.ai/",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
-  "fetchedAt": "2026-11-29T20:22:46.356Z",
-  "contentHash": "952b134f52420369c701ab8c79a086fe7fbee4598a656bf2f28ffa4ed704b27f",
+  "fetchedAt": "2026-12-16T18:24:42.385Z",
+  "contentHash": "34c443b1f678fcf624898336a08b16f205b06fe97c1b935c9fae3827b974c1f3",
   "methodologyVersion": "artificial_analysis_intelligence_index v5",
   "metricDefinitions": [
     {
@@ -142,6 +142,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
+      "creatorID": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+      "name": "MiniMax-M4 (Max)",
+      "slug": "minimax-m4",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 47,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 46,
+        "artificial_analysis_healthcare_and_medical_index": 47,
+        "artificial_analysis_engineering_index": 51,
+        "artificial_analysis_economics_index": 50
       }
     },
     {
@@ -342,15 +361,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 30.9,
+        "artificial_analysis_intelligence_index": 31,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 40.7,
-        "artificial_analysis_strategy_and_ops_index": 46.7,
-        "artificial_analysis_legal_index": 38.8,
-        "artificial_analysis_healthcare_and_medical_index": 40.2,
-        "artificial_analysis_engineering_index": 37.3,
-        "artificial_analysis_economics_index": 39.2
+        "artificial_analysis_finance_and_accounting_index": 41,
+        "artificial_analysis_strategy_and_ops_index": 47,
+        "artificial_analysis_legal_index": 39,
+        "artificial_analysis_healthcare_and_medical_index": 40,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 39
       }
     },
     {
@@ -494,15 +513,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 38.7,
+        "artificial_analysis_intelligence_index": 39,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 47.7,
-        "artificial_analysis_strategy_and_ops_index": 51.1,
-        "artificial_analysis_legal_index": 46.7,
-        "artificial_analysis_healthcare_and_medical_index": 44.1,
-        "artificial_analysis_engineering_index": 45.6,
-        "artificial_analysis_economics_index": 48.1
+        "artificial_analysis_finance_and_accounting_index": 48,
+        "artificial_analysis_strategy_and_ops_index": 51,
+        "artificial_analysis_legal_index": 47,
+        "artificial_analysis_healthcare_and_medical_index": 44,
+        "artificial_analysis_engineering_index": 46,
+        "artificial_analysis_economics_index": 48
       }
     },
     {
@@ -627,15 +646,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 13.7,
+        "artificial_analysis_intelligence_index": 14,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 21.4,
-        "artificial_analysis_strategy_and_ops_index": 24.7,
-        "artificial_analysis_legal_index": 20.6,
+        "artificial_analysis_finance_and_accounting_index": 21,
+        "artificial_analysis_strategy_and_ops_index": 25,
+        "artificial_analysis_legal_index": 21,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 22.3,
-        "artificial_analysis_economics_index": 21.4
+        "artificial_analysis_engineering_index": 22,
+        "artificial_analysis_economics_index": 21
       }
     },
     {
@@ -665,15 +684,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 52.4,
+        "artificial_analysis_intelligence_index": 52,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 55.2,
-        "artificial_analysis_strategy_and_ops_index": 57.2,
-        "artificial_analysis_legal_index": 53.7,
-        "artificial_analysis_healthcare_and_medical_index": 50.8,
-        "artificial_analysis_engineering_index": 57.4,
-        "artificial_analysis_economics_index": 54.8
+        "artificial_analysis_finance_and_accounting_index": 55,
+        "artificial_analysis_strategy_and_ops_index": 57,
+        "artificial_analysis_legal_index": 54,
+        "artificial_analysis_healthcare_and_medical_index": 51,
+        "artificial_analysis_engineering_index": 57,
+        "artificial_analysis_economics_index": 55
       }
     },
     {
@@ -703,34 +722,53 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 11.7,
+        "artificial_analysis_intelligence_index": 12,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 23.3,
-        "artificial_analysis_strategy_and_ops_index": 20.7,
-        "artificial_analysis_legal_index": 23.9,
-        "artificial_analysis_healthcare_and_medical_index": 20.5,
-        "artificial_analysis_engineering_index": 21.2,
-        "artificial_analysis_economics_index": 21.9
+        "artificial_analysis_finance_and_accounting_index": 23,
+        "artificial_analysis_strategy_and_ops_index": 21,
+        "artificial_analysis_legal_index": 24,
+        "artificial_analysis_healthcare_and_medical_index": 20,
+        "artificial_analysis_engineering_index": 21,
+        "artificial_analysis_economics_index": 22
       }
     },
     {
       "id": "094ea3e3-ce41-419e-8bd1-723389663158",
       "creatorID": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
       "name": "Step 5 Preview",
-      "slug": "step-5",
+      "slug": "step-5-preview",
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 28.5,
+        "artificial_analysis_intelligence_index": 29,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 40.5,
-        "artificial_analysis_strategy_and_ops_index": 44.2,
-        "artificial_analysis_legal_index": 38.6,
-        "artificial_analysis_healthcare_and_medical_index": 39.9,
+        "artificial_analysis_finance_and_accounting_index": 41,
+        "artificial_analysis_strategy_and_ops_index": 44,
+        "artificial_analysis_legal_index": 39,
+        "artificial_analysis_healthcare_and_medical_index": 40,
         "artificial_analysis_engineering_index": 37,
-        "artificial_analysis_economics_index": 38.6
+        "artificial_analysis_economics_index": 39
+      }
+    },
+    {
+      "id": "095aab44-21a6-4757-8250-124c540bfbd1",
+      "creatorID": "0c303112-430d-4367-a484-51defaa2e166",
+      "name": "Nemotron 3.5 Bolt E4B (Q4_K_M) (64K Context)",
+      "slug": "nemotron-3-5-bolt-e4b-q4km-64k",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_strategy_and_ops_index": null,
+        "artificial_analysis_legal_index": null,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_economics_index": null
       }
     },
     {
@@ -779,13 +817,13 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 44.1,
+        "artificial_analysis_intelligence_index": 44,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 54.6,
+        "artificial_analysis_finance_and_accounting_index": 55,
         "artificial_analysis_strategy_and_ops_index": 55,
-        "artificial_analysis_legal_index": 54.5,
-        "artificial_analysis_healthcare_and_medical_index": 50.7,
+        "artificial_analysis_legal_index": 55,
+        "artificial_analysis_healthcare_and_medical_index": 51,
         "artificial_analysis_engineering_index": 52,
         "artificial_analysis_economics_index": 51
       }
@@ -877,12 +915,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 14.9,
-        "artificial_analysis_strategy_and_ops_index": 6.4,
-        "artificial_analysis_legal_index": 14.7,
+        "artificial_analysis_finance_and_accounting_index": 15,
+        "artificial_analysis_strategy_and_ops_index": 6,
+        "artificial_analysis_legal_index": 15,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 14.6
+        "artificial_analysis_economics_index": 15
       }
     },
     {
@@ -893,15 +931,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 56.3,
+        "artificial_analysis_intelligence_index": 56,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 59.9,
+        "artificial_analysis_finance_and_accounting_index": 60,
         "artificial_analysis_strategy_and_ops_index": 62,
-        "artificial_analysis_legal_index": 58.4,
+        "artificial_analysis_legal_index": 58,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 64.7,
-        "artificial_analysis_economics_index": 60.2
+        "artificial_analysis_engineering_index": 65,
+        "artificial_analysis_economics_index": 60
       }
     },
     {
@@ -912,15 +950,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 31.3,
+        "artificial_analysis_intelligence_index": 31,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 43.3,
-        "artificial_analysis_strategy_and_ops_index": 49.5,
-        "artificial_analysis_legal_index": 37.8,
+        "artificial_analysis_finance_and_accounting_index": 43,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 38,
+        "artificial_analysis_healthcare_and_medical_index": 39,
+        "artificial_analysis_engineering_index": 36,
+        "artificial_analysis_economics_index": 37
+      }
+    },
+    {
+      "id": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+      "creatorID": "e67e56e3-15cd-43db-b679-da4660a69f41",
+      "name": "GPT-6.3 Astra (Low)",
+      "slug": "gpt-6-3-astra-low",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 43,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 47,
+        "artificial_analysis_strategy_and_ops_index": 50,
+        "artificial_analysis_legal_index": 46,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 35.8,
-        "artificial_analysis_economics_index": 37.3
+        "artificial_analysis_engineering_index": 49,
+        "artificial_analysis_economics_index": 46
       }
     },
     {
@@ -931,15 +988,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 30.5,
+        "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 33.5,
+        "artificial_analysis_finance_and_accounting_index": 34,
         "artificial_analysis_strategy_and_ops_index": 40,
-        "artificial_analysis_legal_index": 28.2,
+        "artificial_analysis_legal_index": 28,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 32.8,
-        "artificial_analysis_economics_index": 31.9
+        "artificial_analysis_engineering_index": 33,
+        "artificial_analysis_economics_index": 32
       }
     },
     {
@@ -950,15 +1007,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 58.4,
+        "artificial_analysis_intelligence_index": 58,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 59.6,
-        "artificial_analysis_strategy_and_ops_index": 57.8,
-        "artificial_analysis_legal_index": 59.5,
-        "artificial_analysis_healthcare_and_medical_index": 54.8,
+        "artificial_analysis_finance_and_accounting_index": 60,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 59,
+        "artificial_analysis_healthcare_and_medical_index": 55,
         "artificial_analysis_engineering_index": 64,
-        "artificial_analysis_economics_index": 57.5
+        "artificial_analysis_economics_index": 58
       }
     },
     {
@@ -988,15 +1045,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 12.5,
+        "artificial_analysis_intelligence_index": 13,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 23.2,
-        "artificial_analysis_strategy_and_ops_index": 18.9,
-        "artificial_analysis_legal_index": 23.1,
-        "artificial_analysis_healthcare_and_medical_index": 17.6,
+        "artificial_analysis_finance_and_accounting_index": 23,
+        "artificial_analysis_strategy_and_ops_index": 19,
+        "artificial_analysis_legal_index": 23,
+        "artificial_analysis_healthcare_and_medical_index": 18,
         "artificial_analysis_engineering_index": 22,
-        "artificial_analysis_economics_index": 24.7
+        "artificial_analysis_economics_index": 25
       }
     },
     {
@@ -1162,12 +1219,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 15.8,
-        "artificial_analysis_strategy_and_ops_index": 7.3,
-        "artificial_analysis_legal_index": 15.3,
+        "artificial_analysis_finance_and_accounting_index": 16,
+        "artificial_analysis_strategy_and_ops_index": 7,
+        "artificial_analysis_legal_index": 15,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 15.7
+        "artificial_analysis_economics_index": 16
       }
     },
     {
@@ -1178,15 +1235,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 10.6,
+        "artificial_analysis_intelligence_index": 11,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 24.5,
-        "artificial_analysis_strategy_and_ops_index": 22.2,
-        "artificial_analysis_legal_index": 20.5,
+        "artificial_analysis_finance_and_accounting_index": 25,
+        "artificial_analysis_strategy_and_ops_index": 22,
+        "artificial_analysis_legal_index": 21,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 19.3,
-        "artificial_analysis_economics_index": 23.3
+        "artificial_analysis_engineering_index": 19,
+        "artificial_analysis_economics_index": 23
       }
     },
     {
@@ -1197,15 +1254,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 26.8,
+        "artificial_analysis_intelligence_index": 27,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 36.9,
-        "artificial_analysis_strategy_and_ops_index": 45.7,
-        "artificial_analysis_legal_index": 33.8,
-        "artificial_analysis_healthcare_and_medical_index": 35.1,
-        "artificial_analysis_engineering_index": 31.1,
-        "artificial_analysis_economics_index": 32.2
+        "artificial_analysis_finance_and_accounting_index": 37,
+        "artificial_analysis_strategy_and_ops_index": 46,
+        "artificial_analysis_legal_index": 34,
+        "artificial_analysis_healthcare_and_medical_index": 35,
+        "artificial_analysis_engineering_index": 31,
+        "artificial_analysis_economics_index": 32
       }
     },
     {
@@ -1387,15 +1444,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 14.2,
+        "artificial_analysis_intelligence_index": 14,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 28.4,
-        "artificial_analysis_strategy_and_ops_index": 22.4,
-        "artificial_analysis_legal_index": 25.1,
+        "artificial_analysis_finance_and_accounting_index": 28,
+        "artificial_analysis_strategy_and_ops_index": 22,
+        "artificial_analysis_legal_index": 25,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 24.4,
-        "artificial_analysis_economics_index": 27.2
+        "artificial_analysis_engineering_index": 24,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -1475,6 +1532,25 @@
       }
     },
     {
+      "id": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+      "creatorID": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
+      "name": "Step 5",
+      "slug": "step-5",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 40,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 52,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 47,
+        "artificial_analysis_healthcare_and_medical_index": 47,
+        "artificial_analysis_engineering_index": 48,
+        "artificial_analysis_economics_index": 48
+      }
+    },
+    {
       "id": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
       "creatorID": "7d59f244-cf07-4d56-8f28-e1f1379f31c8",
       "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
@@ -1482,15 +1558,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.1,
+        "artificial_analysis_intelligence_index": 23,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 30.6,
-        "artificial_analysis_strategy_and_ops_index": 38.8,
-        "artificial_analysis_legal_index": 26.4,
+        "artificial_analysis_finance_and_accounting_index": 31,
+        "artificial_analysis_strategy_and_ops_index": 39,
+        "artificial_analysis_legal_index": 26,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 28.1,
-        "artificial_analysis_economics_index": 27.7
+        "artificial_analysis_engineering_index": 28,
+        "artificial_analysis_economics_index": 28
+      }
+    },
+    {
+      "id": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
+      "creatorID": "ef5ce458-9986-4652-915a-e31fac5506b0",
+      "name": "MAI Code 2",
+      "slug": "mai-code-2",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_strategy_and_ops_index": null,
+        "artificial_analysis_legal_index": null,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_economics_index": null
       }
     },
     {
@@ -1501,15 +1596,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 7.6,
+        "artificial_analysis_intelligence_index": 8,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 18.5,
-        "artificial_analysis_strategy_and_ops_index": 10.9,
-        "artificial_analysis_legal_index": 17.1,
+        "artificial_analysis_finance_and_accounting_index": 19,
+        "artificial_analysis_strategy_and_ops_index": 11,
+        "artificial_analysis_legal_index": 17,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 18.2,
-        "artificial_analysis_economics_index": 18.4
+        "artificial_analysis_engineering_index": 18,
+        "artificial_analysis_economics_index": 18
       }
     },
     {
@@ -1539,15 +1634,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 27.7,
+        "artificial_analysis_intelligence_index": 28,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 38.8,
-        "artificial_analysis_strategy_and_ops_index": 44.5,
-        "artificial_analysis_legal_index": 34.8,
-        "artificial_analysis_healthcare_and_medical_index": 36.6,
-        "artificial_analysis_engineering_index": 34.4,
-        "artificial_analysis_economics_index": 35.3
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 35,
+        "artificial_analysis_healthcare_and_medical_index": 37,
+        "artificial_analysis_engineering_index": 34,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -1558,15 +1653,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.5,
+        "artificial_analysis_intelligence_index": 23,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 30.6,
-        "artificial_analysis_strategy_and_ops_index": 39.4,
-        "artificial_analysis_legal_index": 28.4,
-        "artificial_analysis_healthcare_and_medical_index": 30.5,
+        "artificial_analysis_finance_and_accounting_index": 31,
+        "artificial_analysis_strategy_and_ops_index": 39,
+        "artificial_analysis_legal_index": 28,
+        "artificial_analysis_healthcare_and_medical_index": 30,
         "artificial_analysis_engineering_index": 29,
-        "artificial_analysis_economics_index": 31.2
+        "artificial_analysis_economics_index": 31
       }
     },
     {
@@ -1586,6 +1681,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
+      "creatorID": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+      "name": "Qwen4 35B A3B (High)",
+      "slug": "qwen4-35b-a3b-high",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 23,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 34,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 30,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -1643,6 +1757,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "creatorID": "e67e56e3-15cd-43db-b679-da4660a69f41",
+      "name": "GPT-6.3 Astra (Max)",
+      "slug": "gpt-6-3-astra",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 64,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 61,
+        "artificial_analysis_strategy_and_ops_index": 63,
+        "artificial_analysis_legal_index": 58,
+        "artificial_analysis_healthcare_and_medical_index": 58,
+        "artificial_analysis_engineering_index": 68,
+        "artificial_analysis_economics_index": 62
       }
     },
     {
@@ -1748,15 +1881,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 3.4,
+        "artificial_analysis_intelligence_index": 3,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 9.3,
-        "artificial_analysis_strategy_and_ops_index": 6.2,
-        "artificial_analysis_legal_index": 7.9,
-        "artificial_analysis_healthcare_and_medical_index": 6.3,
-        "artificial_analysis_engineering_index": 9.9,
-        "artificial_analysis_economics_index": 9.9
+        "artificial_analysis_finance_and_accounting_index": 9,
+        "artificial_analysis_strategy_and_ops_index": 6,
+        "artificial_analysis_legal_index": 8,
+        "artificial_analysis_healthcare_and_medical_index": 6,
+        "artificial_analysis_engineering_index": 10,
+        "artificial_analysis_economics_index": 10
       }
     },
     {
@@ -1824,15 +1957,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 55.4,
+        "artificial_analysis_intelligence_index": 55,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 56.8,
-        "artificial_analysis_strategy_and_ops_index": 57.9,
-        "artificial_analysis_legal_index": 55.7,
-        "artificial_analysis_healthcare_and_medical_index": 52.7,
-        "artificial_analysis_engineering_index": 60.4,
-        "artificial_analysis_economics_index": 56.8
+        "artificial_analysis_finance_and_accounting_index": 57,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 56,
+        "artificial_analysis_healthcare_and_medical_index": 53,
+        "artificial_analysis_engineering_index": 60,
+        "artificial_analysis_economics_index": 57
       }
     },
     {
@@ -1903,12 +2036,12 @@
         "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 37.8,
-        "artificial_analysis_strategy_and_ops_index": 37.1,
+        "artificial_analysis_finance_and_accounting_index": 38,
+        "artificial_analysis_strategy_and_ops_index": 37,
         "artificial_analysis_legal_index": 35,
-        "artificial_analysis_healthcare_and_medical_index": 32.2,
-        "artificial_analysis_engineering_index": 36.6,
-        "artificial_analysis_economics_index": 37.9
+        "artificial_analysis_healthcare_and_medical_index": 32,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 38
       }
     },
     {
@@ -1919,15 +2052,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 31.1,
+        "artificial_analysis_intelligence_index": 31,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 45.3,
-        "artificial_analysis_strategy_and_ops_index": 49.3,
-        "artificial_analysis_legal_index": 44.4,
-        "artificial_analysis_healthcare_and_medical_index": 42.9,
-        "artificial_analysis_engineering_index": 37.7,
-        "artificial_analysis_economics_index": 41.3
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 44,
+        "artificial_analysis_healthcare_and_medical_index": 43,
+        "artificial_analysis_engineering_index": 38,
+        "artificial_analysis_economics_index": 41
       }
     },
     {
@@ -2204,15 +2337,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 29.9,
+        "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 38.9,
-        "artificial_analysis_strategy_and_ops_index": 46.9,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 47,
         "artificial_analysis_legal_index": 35,
-        "artificial_analysis_healthcare_and_medical_index": 35.8,
-        "artificial_analysis_engineering_index": 34.3,
-        "artificial_analysis_economics_index": 36.1
+        "artificial_analysis_healthcare_and_medical_index": 36,
+        "artificial_analysis_engineering_index": 34,
+        "artificial_analysis_economics_index": 36
+      }
+    },
+    {
+      "id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "creatorID": "e67e56e3-15cd-43db-b679-da4660a69f41",
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "slug": "gpt-6-3-astra-xhigh",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 62,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 60,
+        "artificial_analysis_strategy_and_ops_index": 63,
+        "artificial_analysis_legal_index": 58,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 66,
+        "artificial_analysis_economics_index": 61
       }
     },
     {
@@ -2261,15 +2413,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 41.5,
+        "artificial_analysis_intelligence_index": 41,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 44.5,
-        "artificial_analysis_strategy_and_ops_index": 51.2,
-        "artificial_analysis_legal_index": 44.1,
-        "artificial_analysis_healthcare_and_medical_index": 43.9,
-        "artificial_analysis_engineering_index": 46.2,
-        "artificial_analysis_economics_index": 44.6
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 51,
+        "artificial_analysis_legal_index": 44,
+        "artificial_analysis_healthcare_and_medical_index": 44,
+        "artificial_analysis_engineering_index": 46,
+        "artificial_analysis_economics_index": 45
       }
     },
     {
@@ -2321,12 +2473,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 23.1,
-        "artificial_analysis_strategy_and_ops_index": 29.9,
-        "artificial_analysis_legal_index": 24.3,
-        "artificial_analysis_healthcare_and_medical_index": 26.3,
+        "artificial_analysis_finance_and_accounting_index": 23,
+        "artificial_analysis_strategy_and_ops_index": 30,
+        "artificial_analysis_legal_index": 24,
+        "artificial_analysis_healthcare_and_medical_index": 26,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 25.2
+        "artificial_analysis_economics_index": 25
       }
     },
     {
@@ -2356,15 +2508,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 35.2,
+        "artificial_analysis_intelligence_index": 35,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 50.6,
-        "artificial_analysis_strategy_and_ops_index": 53.2,
-        "artificial_analysis_legal_index": 46.6,
-        "artificial_analysis_healthcare_and_medical_index": 46.4,
-        "artificial_analysis_engineering_index": 41.6,
-        "artificial_analysis_economics_index": 45.5
+        "artificial_analysis_finance_and_accounting_index": 51,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 47,
+        "artificial_analysis_healthcare_and_medical_index": 46,
+        "artificial_analysis_engineering_index": 42,
+        "artificial_analysis_economics_index": 46
       }
     },
     {
@@ -2397,12 +2549,12 @@
         "artificial_analysis_intelligence_index": 19,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 25.1,
-        "artificial_analysis_strategy_and_ops_index": 27.9,
-        "artificial_analysis_legal_index": 23.5,
-        "artificial_analysis_healthcare_and_medical_index": 21.7,
-        "artificial_analysis_engineering_index": 26.3,
-        "artificial_analysis_economics_index": 27.4
+        "artificial_analysis_finance_and_accounting_index": 25,
+        "artificial_analysis_strategy_and_ops_index": 28,
+        "artificial_analysis_legal_index": 24,
+        "artificial_analysis_healthcare_and_medical_index": 22,
+        "artificial_analysis_engineering_index": 26,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -2413,15 +2565,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.1,
+        "artificial_analysis_intelligence_index": 23,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 34.6,
+        "artificial_analysis_finance_and_accounting_index": 35,
         "artificial_analysis_strategy_and_ops_index": 39,
-        "artificial_analysis_legal_index": 31.3,
+        "artificial_analysis_legal_index": 31,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 30.8,
-        "artificial_analysis_economics_index": 32.1
+        "artificial_analysis_engineering_index": 31,
+        "artificial_analysis_economics_index": 32
       }
     },
     {
@@ -2432,15 +2584,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 55.6,
+        "artificial_analysis_intelligence_index": 56,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 55.5,
-        "artificial_analysis_strategy_and_ops_index": 57.9,
-        "artificial_analysis_legal_index": 52.8,
-        "artificial_analysis_healthcare_and_medical_index": 52.1,
-        "artificial_analysis_engineering_index": 59.8,
-        "artificial_analysis_economics_index": 55.4
+        "artificial_analysis_finance_and_accounting_index": 55,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 53,
+        "artificial_analysis_healthcare_and_medical_index": 52,
+        "artificial_analysis_engineering_index": 60,
+        "artificial_analysis_economics_index": 55
       }
     },
     {
@@ -2508,15 +2660,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 5.5,
+        "artificial_analysis_intelligence_index": 6,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 14.9,
-        "artificial_analysis_strategy_and_ops_index": 7.1,
-        "artificial_analysis_legal_index": 14.2,
+        "artificial_analysis_finance_and_accounting_index": 15,
+        "artificial_analysis_strategy_and_ops_index": 7,
+        "artificial_analysis_legal_index": 14,
         "artificial_analysis_healthcare_and_medical_index": 9,
-        "artificial_analysis_engineering_index": 15.5,
-        "artificial_analysis_economics_index": 14.8
+        "artificial_analysis_engineering_index": 15,
+        "artificial_analysis_economics_index": 15
+      }
+    },
+    {
+      "id": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
+      "creatorID": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
+      "name": "GLM-5.4 (Low)",
+      "slug": "glm-5-4-low",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 31,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 38,
+        "artificial_analysis_strategy_and_ops_index": 46,
+        "artificial_analysis_legal_index": 33,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 35,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -2584,15 +2755,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 1.7,
+        "artificial_analysis_intelligence_index": 2,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 4,
-        "artificial_analysis_strategy_and_ops_index": 2.5,
-        "artificial_analysis_legal_index": 4.6,
+        "artificial_analysis_strategy_and_ops_index": 3,
+        "artificial_analysis_legal_index": 5,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 5.2,
-        "artificial_analysis_economics_index": 4.7
+        "artificial_analysis_engineering_index": 5,
+        "artificial_analysis_economics_index": 5
       }
     },
     {
@@ -2603,15 +2774,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.9,
+        "artificial_analysis_intelligence_index": 55,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 60.2,
-        "artificial_analysis_strategy_and_ops_index": 59.5,
-        "artificial_analysis_legal_index": 60.1,
-        "artificial_analysis_healthcare_and_medical_index": 55.7,
+        "artificial_analysis_finance_and_accounting_index": 60,
+        "artificial_analysis_strategy_and_ops_index": 59,
+        "artificial_analysis_legal_index": 60,
+        "artificial_analysis_healthcare_and_medical_index": 56,
         "artificial_analysis_engineering_index": 61,
-        "artificial_analysis_economics_index": 57.3
+        "artificial_analysis_economics_index": 57
       }
     },
     {
@@ -2869,15 +3040,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 6.2,
+        "artificial_analysis_intelligence_index": 6,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 17,
-        "artificial_analysis_strategy_and_ops_index": 7.4,
-        "artificial_analysis_legal_index": 15.9,
-        "artificial_analysis_healthcare_and_medical_index": 10.7,
-        "artificial_analysis_engineering_index": 16.4,
-        "artificial_analysis_economics_index": 16.7
+        "artificial_analysis_strategy_and_ops_index": 7,
+        "artificial_analysis_legal_index": 16,
+        "artificial_analysis_healthcare_and_medical_index": 11,
+        "artificial_analysis_engineering_index": 16,
+        "artificial_analysis_economics_index": 17
       }
     },
     {
@@ -2888,15 +3059,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 56.9,
+        "artificial_analysis_intelligence_index": 57,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 57.4,
+        "artificial_analysis_finance_and_accounting_index": 57,
         "artificial_analysis_strategy_and_ops_index": 58,
-        "artificial_analysis_legal_index": 55.6,
-        "artificial_analysis_healthcare_and_medical_index": 53.7,
-        "artificial_analysis_engineering_index": 61.8,
-        "artificial_analysis_economics_index": 57.2
+        "artificial_analysis_legal_index": 56,
+        "artificial_analysis_healthcare_and_medical_index": 54,
+        "artificial_analysis_engineering_index": 62,
+        "artificial_analysis_economics_index": 57
       }
     },
     {
@@ -2907,15 +3078,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 59.1,
+        "artificial_analysis_intelligence_index": 59,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 59.4,
-        "artificial_analysis_strategy_and_ops_index": 61.4,
+        "artificial_analysis_finance_and_accounting_index": 59,
+        "artificial_analysis_strategy_and_ops_index": 61,
         "artificial_analysis_legal_index": 58,
-        "artificial_analysis_healthcare_and_medical_index": 57.9,
-        "artificial_analysis_engineering_index": 65.3,
-        "artificial_analysis_economics_index": 60.3
+        "artificial_analysis_healthcare_and_medical_index": 58,
+        "artificial_analysis_engineering_index": 65,
+        "artificial_analysis_economics_index": 60
       }
     },
     {
@@ -3062,12 +3233,12 @@
         "artificial_analysis_intelligence_index": 8,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 20.5,
-        "artificial_analysis_strategy_and_ops_index": 16.1,
-        "artificial_analysis_legal_index": 16.7,
+        "artificial_analysis_finance_and_accounting_index": 21,
+        "artificial_analysis_strategy_and_ops_index": 16,
+        "artificial_analysis_legal_index": 17,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": 17,
-        "artificial_analysis_economics_index": 19.5
+        "artificial_analysis_economics_index": 20
       }
     },
     {
@@ -3211,15 +3382,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 25.2,
+        "artificial_analysis_intelligence_index": 25,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 38.1,
-        "artificial_analysis_strategy_and_ops_index": 43.4,
-        "artificial_analysis_legal_index": 32.9,
-        "artificial_analysis_healthcare_and_medical_index": 33.8,
-        "artificial_analysis_engineering_index": 30.9,
-        "artificial_analysis_economics_index": 34.4
+        "artificial_analysis_finance_and_accounting_index": 38,
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 33,
+        "artificial_analysis_healthcare_and_medical_index": 34,
+        "artificial_analysis_engineering_index": 31,
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -3271,12 +3442,12 @@
         "artificial_analysis_intelligence_index": 10,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 22.2,
-        "artificial_analysis_strategy_and_ops_index": 16.4,
-        "artificial_analysis_legal_index": 21.8,
-        "artificial_analysis_healthcare_and_medical_index": 18.6,
-        "artificial_analysis_engineering_index": 17.3,
-        "artificial_analysis_economics_index": 21.7
+        "artificial_analysis_finance_and_accounting_index": 22,
+        "artificial_analysis_strategy_and_ops_index": 16,
+        "artificial_analysis_legal_index": 22,
+        "artificial_analysis_healthcare_and_medical_index": 19,
+        "artificial_analysis_engineering_index": 17,
+        "artificial_analysis_economics_index": 22
       }
     },
     {
@@ -3306,15 +3477,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 24.9,
+        "artificial_analysis_intelligence_index": 25,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 42,
-        "artificial_analysis_strategy_and_ops_index": 43.4,
-        "artificial_analysis_legal_index": 39.6,
-        "artificial_analysis_healthcare_and_medical_index": 39.1,
-        "artificial_analysis_engineering_index": 35.1,
-        "artificial_analysis_economics_index": 39.6
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": 39,
+        "artificial_analysis_engineering_index": 35,
+        "artificial_analysis_economics_index": 40
       }
     },
     {
@@ -3325,15 +3496,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 18.5,
+        "artificial_analysis_intelligence_index": 18,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 26.3,
-        "artificial_analysis_strategy_and_ops_index": 33.8,
-        "artificial_analysis_legal_index": 24.5,
-        "artificial_analysis_healthcare_and_medical_index": 27.4,
-        "artificial_analysis_engineering_index": 24.9,
-        "artificial_analysis_economics_index": 26.7
+        "artificial_analysis_finance_and_accounting_index": 26,
+        "artificial_analysis_strategy_and_ops_index": 34,
+        "artificial_analysis_legal_index": 24,
+        "artificial_analysis_healthcare_and_medical_index": 27,
+        "artificial_analysis_engineering_index": 25,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -3401,15 +3572,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 40.5,
+        "artificial_analysis_intelligence_index": 41,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 50.1,
-        "artificial_analysis_strategy_and_ops_index": 54.1,
-        "artificial_analysis_legal_index": 46.2,
+        "artificial_analysis_finance_and_accounting_index": 50,
+        "artificial_analysis_strategy_and_ops_index": 54,
+        "artificial_analysis_legal_index": 46,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 46.5,
-        "artificial_analysis_economics_index": 47.9
+        "artificial_analysis_engineering_index": 47,
+        "artificial_analysis_economics_index": 48
       }
     },
     {
@@ -3515,15 +3686,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 43.2,
+        "artificial_analysis_intelligence_index": 43,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 47.5,
-        "artificial_analysis_strategy_and_ops_index": 52.3,
-        "artificial_analysis_legal_index": 48.1,
-        "artificial_analysis_healthcare_and_medical_index": 45.3,
-        "artificial_analysis_engineering_index": 50.3,
-        "artificial_analysis_economics_index": 49.7
+        "artificial_analysis_finance_and_accounting_index": 47,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 48,
+        "artificial_analysis_healthcare_and_medical_index": 45,
+        "artificial_analysis_engineering_index": 50,
+        "artificial_analysis_economics_index": 50
       }
     },
     {
@@ -3534,15 +3705,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 50.3,
+        "artificial_analysis_intelligence_index": 50,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 53.2,
-        "artificial_analysis_strategy_and_ops_index": 55.4,
-        "artificial_analysis_legal_index": 51.8,
-        "artificial_analysis_healthcare_and_medical_index": 48.8,
-        "artificial_analysis_engineering_index": 55.3,
-        "artificial_analysis_economics_index": 52.8
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 52,
+        "artificial_analysis_healthcare_and_medical_index": 49,
+        "artificial_analysis_engineering_index": 55,
+        "artificial_analysis_economics_index": 53
       }
     },
     {
@@ -3581,6 +3752,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc",
+      "creatorID": "b2c5c58a-a26f-46f2-80ea-3bd23dfbd3ca",
+      "name": "Nex N3-Flash-Preview (max)",
+      "slug": "nex-n3-flash-preview",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 30,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 51,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 39
       }
     },
     {
@@ -3686,15 +3876,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 49.3,
+        "artificial_analysis_intelligence_index": 49,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 53.8,
+        "artificial_analysis_finance_and_accounting_index": 54,
         "artificial_analysis_strategy_and_ops_index": 58,
-        "artificial_analysis_legal_index": 54.5,
-        "artificial_analysis_healthcare_and_medical_index": 51.2,
-        "artificial_analysis_engineering_index": 56.8,
-        "artificial_analysis_economics_index": 57.3
+        "artificial_analysis_legal_index": 54,
+        "artificial_analysis_healthcare_and_medical_index": 51,
+        "artificial_analysis_engineering_index": 57,
+        "artificial_analysis_economics_index": 57
       }
     },
     {
@@ -3736,6 +3926,44 @@
       }
     },
     {
+      "id": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+      "creatorID": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+      "name": "MiniMax-M4 (Medium)",
+      "slug": "minimax-m4-medium",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 41,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 51,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 44,
+        "artificial_analysis_economics_index": 43
+      }
+    },
+    {
+      "id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "creatorID": "e67e56e3-15cd-43db-b679-da4660a69f41",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "slug": "gpt-6-3-astra-persistent",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 63,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 60,
+        "artificial_analysis_strategy_and_ops_index": 63,
+        "artificial_analysis_legal_index": 59,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 67,
+        "artificial_analysis_economics_index": 62
+      }
+    },
+    {
       "id": "3fd96175-4ef1-434c-8795-f873aec2abc1",
       "creatorID": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
       "name": "Mistral Small 4 (Reasoning)",
@@ -3743,15 +3971,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 4.3,
+        "artificial_analysis_intelligence_index": 4,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 11.6,
-        "artificial_analysis_strategy_and_ops_index": 6.8,
-        "artificial_analysis_legal_index": 11.6,
-        "artificial_analysis_healthcare_and_medical_index": 8.8,
-        "artificial_analysis_engineering_index": 13.3,
-        "artificial_analysis_economics_index": 11.7
+        "artificial_analysis_finance_and_accounting_index": 12,
+        "artificial_analysis_strategy_and_ops_index": 7,
+        "artificial_analysis_legal_index": 12,
+        "artificial_analysis_healthcare_and_medical_index": 9,
+        "artificial_analysis_engineering_index": 13,
+        "artificial_analysis_economics_index": 12
       }
     },
     {
@@ -3812,6 +4040,25 @@
       }
     },
     {
+      "id": "4151e667-9456-4c94-907f-2526f9dc88af",
+      "creatorID": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+      "name": "Qwen4 35B A3B (Low)",
+      "slug": "qwen4-35b-a3b-low",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 23,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 38,
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 33,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 30,
+        "artificial_analysis_economics_index": 34
+      }
+    },
+    {
       "id": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
       "creatorID": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "name": "Claude Haiku 5.5 (Xhigh)",
@@ -3819,14 +4066,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 34.6,
+        "artificial_analysis_intelligence_index": 35,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 41.1,
-        "artificial_analysis_strategy_and_ops_index": 39.1,
-        "artificial_analysis_legal_index": 37.1,
-        "artificial_analysis_healthcare_and_medical_index": 34.1,
-        "artificial_analysis_engineering_index": 40.5,
+        "artificial_analysis_finance_and_accounting_index": 41,
+        "artificial_analysis_strategy_and_ops_index": 39,
+        "artificial_analysis_legal_index": 37,
+        "artificial_analysis_healthcare_and_medical_index": 34,
+        "artificial_analysis_engineering_index": 41,
         "artificial_analysis_economics_index": 41
       }
     },
@@ -3876,15 +4123,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.8,
+        "artificial_analysis_intelligence_index": 24,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 31.8,
-        "artificial_analysis_strategy_and_ops_index": 40.7,
-        "artificial_analysis_legal_index": 27.7,
-        "artificial_analysis_healthcare_and_medical_index": 32.4,
-        "artificial_analysis_engineering_index": 29.4,
-        "artificial_analysis_economics_index": 32.8
+        "artificial_analysis_finance_and_accounting_index": 32,
+        "artificial_analysis_strategy_and_ops_index": 41,
+        "artificial_analysis_legal_index": 28,
+        "artificial_analysis_healthcare_and_medical_index": 32,
+        "artificial_analysis_engineering_index": 29,
+        "artificial_analysis_economics_index": 33
       }
     },
     {
@@ -3895,15 +4142,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 18.6,
+        "artificial_analysis_intelligence_index": 19,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 28.5,
-        "artificial_analysis_strategy_and_ops_index": 27.3,
-        "artificial_analysis_legal_index": 27.1,
-        "artificial_analysis_healthcare_and_medical_index": 24.8,
-        "artificial_analysis_engineering_index": 26.8,
-        "artificial_analysis_economics_index": 28.6
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 27,
+        "artificial_analysis_legal_index": 27,
+        "artificial_analysis_healthcare_and_medical_index": 25,
+        "artificial_analysis_engineering_index": 27,
+        "artificial_analysis_economics_index": 29
       }
     },
     {
@@ -4085,15 +4332,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 34.8,
+        "artificial_analysis_intelligence_index": 35,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.2,
-        "artificial_analysis_strategy_and_ops_index": 47.5,
-        "artificial_analysis_legal_index": 43.5,
-        "artificial_analysis_healthcare_and_medical_index": 45.1,
-        "artificial_analysis_engineering_index": 43.2,
-        "artificial_analysis_economics_index": 44.5
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 48,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": 45,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 44
       }
     },
     {
@@ -4370,15 +4617,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 47.7,
+        "artificial_analysis_intelligence_index": 48,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 52.9,
-        "artificial_analysis_strategy_and_ops_index": 55.8,
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 56,
         "artificial_analysis_legal_index": 52,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 52.8,
-        "artificial_analysis_economics_index": 48.7
+        "artificial_analysis_engineering_index": 53,
+        "artificial_analysis_economics_index": 49
       }
     },
     {
@@ -4560,15 +4807,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 20.4,
+        "artificial_analysis_intelligence_index": 20,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 32.7,
+        "artificial_analysis_finance_and_accounting_index": 33,
         "artificial_analysis_strategy_and_ops_index": 36,
-        "artificial_analysis_legal_index": 27.2,
+        "artificial_analysis_legal_index": 27,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 26.7,
-        "artificial_analysis_economics_index": 28.3
+        "artificial_analysis_engineering_index": 27,
+        "artificial_analysis_economics_index": 28
       }
     },
     {
@@ -4712,15 +4959,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 17.4,
+        "artificial_analysis_intelligence_index": 17,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 28.3,
+        "artificial_analysis_finance_and_accounting_index": 28,
         "artificial_analysis_strategy_and_ops_index": 37,
-        "artificial_analysis_legal_index": 27.7,
-        "artificial_analysis_healthcare_and_medical_index": 29.2,
-        "artificial_analysis_engineering_index": 22.8,
-        "artificial_analysis_economics_index": 27.7
+        "artificial_analysis_legal_index": 28,
+        "artificial_analysis_healthcare_and_medical_index": 29,
+        "artificial_analysis_engineering_index": 23,
+        "artificial_analysis_economics_index": 28
       }
     },
     {
@@ -4864,15 +5111,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 29.7,
+        "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.6,
-        "artificial_analysis_strategy_and_ops_index": 47.6,
-        "artificial_analysis_legal_index": 35.5,
-        "artificial_analysis_healthcare_and_medical_index": 38.3,
-        "artificial_analysis_engineering_index": 35.5,
-        "artificial_analysis_economics_index": 36.5
+        "artificial_analysis_finance_and_accounting_index": 43,
+        "artificial_analysis_strategy_and_ops_index": 48,
+        "artificial_analysis_legal_index": 36,
+        "artificial_analysis_healthcare_and_medical_index": 38,
+        "artificial_analysis_engineering_index": 36,
+        "artificial_analysis_economics_index": 36
       }
     },
     {
@@ -4883,15 +5130,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 13.8,
+        "artificial_analysis_intelligence_index": 14,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 28.6,
-        "artificial_analysis_strategy_and_ops_index": 26.9,
-        "artificial_analysis_legal_index": 24.5,
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 27,
+        "artificial_analysis_legal_index": 24,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 23.3,
-        "artificial_analysis_economics_index": 27.1
+        "artificial_analysis_engineering_index": 23,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -5016,15 +5263,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 18.5,
+        "artificial_analysis_intelligence_index": 19,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 37.2,
-        "artificial_analysis_strategy_and_ops_index": 39.7,
-        "artificial_analysis_legal_index": 31.7,
+        "artificial_analysis_finance_and_accounting_index": 37,
+        "artificial_analysis_strategy_and_ops_index": 40,
+        "artificial_analysis_legal_index": 32,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": 25,
-        "artificial_analysis_economics_index": 32.1
+        "artificial_analysis_economics_index": 32
       }
     },
     {
@@ -5092,15 +5339,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 6.3,
+        "artificial_analysis_intelligence_index": 6,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 10,
-        "artificial_analysis_strategy_and_ops_index": 9.6,
-        "artificial_analysis_legal_index": 12.5,
+        "artificial_analysis_strategy_and_ops_index": 10,
+        "artificial_analysis_legal_index": 13,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 15.4,
-        "artificial_analysis_economics_index": 12.2
+        "artificial_analysis_engineering_index": 15,
+        "artificial_analysis_economics_index": 12
       }
     },
     {
@@ -5130,14 +5377,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 61.8,
+        "artificial_analysis_intelligence_index": 62,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 60.2,
+        "artificial_analysis_finance_and_accounting_index": 60,
         "artificial_analysis_strategy_and_ops_index": 62,
-        "artificial_analysis_legal_index": 56.9,
-        "artificial_analysis_healthcare_and_medical_index": 54.9,
-        "artificial_analysis_engineering_index": 65.3,
+        "artificial_analysis_legal_index": 57,
+        "artificial_analysis_healthcare_and_medical_index": 55,
+        "artificial_analysis_engineering_index": 65,
         "artificial_analysis_economics_index": 59
       }
     },
@@ -5149,15 +5396,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 64.8,
+        "artificial_analysis_intelligence_index": 65,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 64.7,
-        "artificial_analysis_strategy_and_ops_index": 67.4,
-        "artificial_analysis_legal_index": 63.3,
-        "artificial_analysis_healthcare_and_medical_index": 65.4,
-        "artificial_analysis_engineering_index": 72.8,
-        "artificial_analysis_economics_index": 66.5
+        "artificial_analysis_finance_and_accounting_index": 65,
+        "artificial_analysis_strategy_and_ops_index": 67,
+        "artificial_analysis_legal_index": 63,
+        "artificial_analysis_healthcare_and_medical_index": 65,
+        "artificial_analysis_engineering_index": 73,
+        "artificial_analysis_economics_index": 67
       }
     },
     {
@@ -5168,15 +5415,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 35.4,
+        "artificial_analysis_intelligence_index": 35,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 51.7,
-        "artificial_analysis_strategy_and_ops_index": 54.8,
-        "artificial_analysis_legal_index": 47.2,
-        "artificial_analysis_healthcare_and_medical_index": 46.6,
-        "artificial_analysis_engineering_index": 41.7,
-        "artificial_analysis_economics_index": 45.7
+        "artificial_analysis_finance_and_accounting_index": 52,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 47,
+        "artificial_analysis_healthcare_and_medical_index": 47,
+        "artificial_analysis_engineering_index": 42,
+        "artificial_analysis_economics_index": 46
       }
     },
     {
@@ -5206,15 +5453,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 6.2,
+        "artificial_analysis_intelligence_index": 6,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 12.1,
-        "artificial_analysis_strategy_and_ops_index": 10.5,
-        "artificial_analysis_legal_index": 14.7,
-        "artificial_analysis_healthcare_and_medical_index": 10.6,
-        "artificial_analysis_engineering_index": 14.6,
-        "artificial_analysis_economics_index": 13.7
+        "artificial_analysis_finance_and_accounting_index": 12,
+        "artificial_analysis_strategy_and_ops_index": 10,
+        "artificial_analysis_legal_index": 15,
+        "artificial_analysis_healthcare_and_medical_index": 11,
+        "artificial_analysis_engineering_index": 15,
+        "artificial_analysis_economics_index": 14
       }
     },
     {
@@ -5415,15 +5662,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 11.8,
+        "artificial_analysis_intelligence_index": 12,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 24.2,
-        "artificial_analysis_strategy_and_ops_index": 15.3,
-        "artificial_analysis_legal_index": 22.6,
+        "artificial_analysis_finance_and_accounting_index": 24,
+        "artificial_analysis_strategy_and_ops_index": 15,
+        "artificial_analysis_legal_index": 23,
         "artificial_analysis_healthcare_and_medical_index": 18,
-        "artificial_analysis_engineering_index": 22.8,
-        "artificial_analysis_economics_index": 24.1
+        "artificial_analysis_engineering_index": 23,
+        "artificial_analysis_economics_index": 24
       }
     },
     {
@@ -5510,15 +5757,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 27.9,
+        "artificial_analysis_intelligence_index": 28,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 38.5,
-        "artificial_analysis_strategy_and_ops_index": 44.8,
-        "artificial_analysis_legal_index": 36.1,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 36,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 33.8,
-        "artificial_analysis_economics_index": 36.2
+        "artificial_analysis_engineering_index": 34,
+        "artificial_analysis_economics_index": 36
       }
     },
     {
@@ -5921,6 +6168,25 @@
       }
     },
     {
+      "id": "61b01ef1-bf47-428f-927a-9863c1a63598",
+      "creatorID": "c1c9377c-4745-4762-94b7-88c045ccda28",
+      "name": "Nanbeige4.3-3B",
+      "slug": "nanbeige4-3-3b",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 15,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 31,
+        "artificial_analysis_strategy_and_ops_index": 34,
+        "artificial_analysis_legal_index": 25,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 21,
+        "artificial_analysis_economics_index": 25
+      }
+    },
+    {
       "id": "61bd9367-e520-4ec8-989e-5fbf50e61610",
       "creatorID": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
       "name": "Nova 2.0 Lite (High)",
@@ -5970,7 +6236,7 @@
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": null,
-        "artificial_analysis_strategy_and_ops_index": 21.1,
+        "artificial_analysis_strategy_and_ops_index": 21,
         "artificial_analysis_legal_index": null,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
@@ -6004,15 +6270,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 9.4,
+        "artificial_analysis_intelligence_index": 9,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 19,
         "artificial_analysis_strategy_and_ops_index": 17,
-        "artificial_analysis_legal_index": 16.6,
-        "artificial_analysis_healthcare_and_medical_index": 15.7,
-        "artificial_analysis_engineering_index": 16.6,
-        "artificial_analysis_economics_index": 19.3
+        "artificial_analysis_legal_index": 17,
+        "artificial_analysis_healthcare_and_medical_index": 16,
+        "artificial_analysis_engineering_index": 17,
+        "artificial_analysis_economics_index": 19
       }
     },
     {
@@ -6118,15 +6384,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 17.5,
+        "artificial_analysis_intelligence_index": 18,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 29.3,
-        "artificial_analysis_strategy_and_ops_index": 34.4,
-        "artificial_analysis_legal_index": 26.2,
-        "artificial_analysis_healthcare_and_medical_index": 24.1,
-        "artificial_analysis_engineering_index": 21.7,
-        "artificial_analysis_economics_index": 27.3
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 34,
+        "artificial_analysis_legal_index": 26,
+        "artificial_analysis_healthcare_and_medical_index": 24,
+        "artificial_analysis_engineering_index": 22,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -6137,15 +6403,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 46.6,
+        "artificial_analysis_intelligence_index": 47,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 53.3,
-        "artificial_analysis_strategy_and_ops_index": 57.6,
-        "artificial_analysis_legal_index": 49.2,
-        "artificial_analysis_healthcare_and_medical_index": 51.6,
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 49,
+        "artificial_analysis_healthcare_and_medical_index": 52,
         "artificial_analysis_engineering_index": 51,
-        "artificial_analysis_economics_index": 49.9
+        "artificial_analysis_economics_index": 50
       }
     },
     {
@@ -6251,15 +6517,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 17.7,
+        "artificial_analysis_intelligence_index": 18,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 30.2,
-        "artificial_analysis_strategy_and_ops_index": 34.5,
-        "artificial_analysis_legal_index": 28.1,
-        "artificial_analysis_healthcare_and_medical_index": 30.7,
-        "artificial_analysis_engineering_index": 25.2,
-        "artificial_analysis_economics_index": 27.1
+        "artificial_analysis_finance_and_accounting_index": 30,
+        "artificial_analysis_strategy_and_ops_index": 34,
+        "artificial_analysis_legal_index": 28,
+        "artificial_analysis_healthcare_and_medical_index": 31,
+        "artificial_analysis_engineering_index": 25,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -6415,6 +6681,25 @@
       }
     },
     {
+      "id": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+      "creatorID": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+      "name": "MiniMax-M4 (Xhigh)",
+      "slug": "minimax-m4-xhigh",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 42,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 47,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 41,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 45,
+        "artificial_analysis_economics_index": 44
+      }
+    },
+    {
       "id": "6d6fa1c9-b833-40b2-8a58-fa810e24a84e",
       "creatorID": "4df238a9-d4fd-4cf2-ab1e-d12956c41f9b",
       "name": "Ling-3.0-flash-Fin",
@@ -6501,12 +6786,12 @@
         "artificial_analysis_intelligence_index": 4,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 7.1,
-        "artificial_analysis_strategy_and_ops_index": 5.3,
-        "artificial_analysis_legal_index": 6.9,
+        "artificial_analysis_finance_and_accounting_index": 7,
+        "artificial_analysis_strategy_and_ops_index": 5,
+        "artificial_analysis_legal_index": 7,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 11.1,
-        "artificial_analysis_economics_index": 8.2
+        "artificial_analysis_engineering_index": 11,
+        "artificial_analysis_economics_index": 8
       }
     },
     {
@@ -6612,15 +6897,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 27.9,
+        "artificial_analysis_intelligence_index": 28,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 33.9,
-        "artificial_analysis_strategy_and_ops_index": 43.2,
-        "artificial_analysis_legal_index": 32.2,
-        "artificial_analysis_healthcare_and_medical_index": 34.8,
-        "artificial_analysis_engineering_index": 33.3,
-        "artificial_analysis_economics_index": 34.5
+        "artificial_analysis_finance_and_accounting_index": 34,
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 32,
+        "artificial_analysis_healthcare_and_medical_index": 35,
+        "artificial_analysis_engineering_index": 33,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -6802,15 +7087,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 12.9,
+        "artificial_analysis_intelligence_index": 13,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 23.7,
+        "artificial_analysis_finance_and_accounting_index": 24,
         "artificial_analysis_strategy_and_ops_index": 18,
-        "artificial_analysis_legal_index": 21.7,
-        "artificial_analysis_healthcare_and_medical_index": 18.6,
-        "artificial_analysis_engineering_index": 23.1,
-        "artificial_analysis_economics_index": 24.9
+        "artificial_analysis_legal_index": 22,
+        "artificial_analysis_healthcare_and_medical_index": 19,
+        "artificial_analysis_engineering_index": 23,
+        "artificial_analysis_economics_index": 25
       }
     },
     {
@@ -6916,15 +7201,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 30.1,
+        "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 41.7,
-        "artificial_analysis_strategy_and_ops_index": 47.2,
-        "artificial_analysis_legal_index": 41.6,
-        "artificial_analysis_healthcare_and_medical_index": 38.3,
-        "artificial_analysis_engineering_index": 37.5,
-        "artificial_analysis_economics_index": 39.4
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 47,
+        "artificial_analysis_legal_index": 42,
+        "artificial_analysis_healthcare_and_medical_index": 38,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 39
       }
     },
     {
@@ -6954,15 +7239,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 62.2,
+        "artificial_analysis_intelligence_index": 62,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 60.9,
-        "artificial_analysis_strategy_and_ops_index": 63.3,
-        "artificial_analysis_legal_index": 58.7,
+        "artificial_analysis_finance_and_accounting_index": 61,
+        "artificial_analysis_strategy_and_ops_index": 63,
+        "artificial_analysis_legal_index": 59,
         "artificial_analysis_healthcare_and_medical_index": 57,
-        "artificial_analysis_engineering_index": 66.7,
-        "artificial_analysis_economics_index": 61.1
+        "artificial_analysis_engineering_index": 67,
+        "artificial_analysis_economics_index": 61
       }
     },
     {
@@ -6982,6 +7267,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "76111b32-7646-4ecc-8b47-441b4cac4103",
+      "creatorID": "e67e56e3-15cd-43db-b679-da4660a69f41",
+      "name": "GPT-6.3 Astra (High)",
+      "slug": "gpt-6-3-astra-high",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 61,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 60,
+        "artificial_analysis_strategy_and_ops_index": 62,
+        "artificial_analysis_legal_index": 57,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 65,
+        "artificial_analysis_economics_index": 59
       }
     },
     {
@@ -7042,6 +7346,25 @@
       }
     },
     {
+      "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "creatorID": "4df238a9-d4fd-4cf2-ab1e-d12956c41f9b",
+      "name": "Ling 3.2 Flash",
+      "slug": "ling-3-2-flash",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 33,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 38,
+        "artificial_analysis_healthcare_and_medical_index": 39,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 41
+      }
+    },
+    {
       "id": "765c9f31-95ec-4f14-900a-80614c3b0777",
       "creatorID": "e8fe48d4-d420-48a5-87db-fcd5f5b14d5c",
       "name": "Mercury 2.5",
@@ -7068,14 +7391,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 62.2,
+        "artificial_analysis_intelligence_index": 62,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 63.3,
-        "artificial_analysis_strategy_and_ops_index": 65.4,
-        "artificial_analysis_legal_index": 61.8,
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 65,
+        "artificial_analysis_legal_index": 62,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 70.2,
+        "artificial_analysis_engineering_index": 70,
         "artificial_analysis_economics_index": 64
       }
     },
@@ -7172,6 +7495,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+      "creatorID": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+      "name": "Muse Ember 1.1 (Max)",
+      "slug": "muse-ember-1-1",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 41,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 47,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": 43,
+        "artificial_analysis_engineering_index": 46,
+        "artificial_analysis_economics_index": 44
       }
     },
     {
@@ -7315,15 +7657,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 34.2,
+        "artificial_analysis_intelligence_index": 34,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 43.6,
-        "artificial_analysis_strategy_and_ops_index": 48.5,
-        "artificial_analysis_legal_index": 37.8,
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 38,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": 41,
-        "artificial_analysis_economics_index": 40.4
+        "artificial_analysis_economics_index": 40
       }
     },
     {
@@ -7429,15 +7771,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 61.5,
+        "artificial_analysis_intelligence_index": 62,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 65.1,
-        "artificial_analysis_strategy_and_ops_index": 63.8,
-        "artificial_analysis_legal_index": 63.8,
-        "artificial_analysis_healthcare_and_medical_index": 60.1,
+        "artificial_analysis_finance_and_accounting_index": 65,
+        "artificial_analysis_strategy_and_ops_index": 64,
+        "artificial_analysis_legal_index": 64,
+        "artificial_analysis_healthcare_and_medical_index": 60,
         "artificial_analysis_engineering_index": 67,
-        "artificial_analysis_economics_index": 61.9
+        "artificial_analysis_economics_index": 62
       }
     },
     {
@@ -7467,15 +7809,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36.5,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 43.6,
-        "artificial_analysis_strategy_and_ops_index": 39.1,
-        "artificial_analysis_legal_index": 38.7,
-        "artificial_analysis_healthcare_and_medical_index": 37.5,
-        "artificial_analysis_engineering_index": 42.6,
-        "artificial_analysis_economics_index": 42.7
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 39,
+        "artificial_analysis_legal_index": 39,
+        "artificial_analysis_healthcare_and_medical_index": 37,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 43
       }
     },
     {
@@ -7486,14 +7828,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 21.5,
+        "artificial_analysis_intelligence_index": 21,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 29.3,
-        "artificial_analysis_strategy_and_ops_index": 37.8,
-        "artificial_analysis_legal_index": 26.7,
-        "artificial_analysis_healthcare_and_medical_index": 29.2,
-        "artificial_analysis_engineering_index": 27.3,
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 38,
+        "artificial_analysis_legal_index": 27,
+        "artificial_analysis_healthcare_and_medical_index": 29,
+        "artificial_analysis_engineering_index": 27,
         "artificial_analysis_economics_index": 29
       }
     },
@@ -7543,15 +7885,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 15.7,
+        "artificial_analysis_intelligence_index": 16,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 28.3,
-        "artificial_analysis_strategy_and_ops_index": 29.2,
-        "artificial_analysis_legal_index": 27.4,
-        "artificial_analysis_healthcare_and_medical_index": 23.2,
-        "artificial_analysis_engineering_index": 21.3,
-        "artificial_analysis_economics_index": 26.5
+        "artificial_analysis_finance_and_accounting_index": 28,
+        "artificial_analysis_strategy_and_ops_index": 29,
+        "artificial_analysis_legal_index": 27,
+        "artificial_analysis_healthcare_and_medical_index": 23,
+        "artificial_analysis_engineering_index": 21,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -7585,7 +7927,7 @@
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": null,
-        "artificial_analysis_strategy_and_ops_index": 9.7,
+        "artificial_analysis_strategy_and_ops_index": 10,
         "artificial_analysis_legal_index": null,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
@@ -7669,6 +8011,25 @@
       }
     },
     {
+      "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+      "creatorID": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "slug": "deepseek-v4-1-flash",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 41,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": 44,
+        "artificial_analysis_engineering_index": 45,
+        "artificial_analysis_economics_index": 43
+      }
+    },
+    {
       "id": "80f7860a-7665-4658-9f05-15bccf5f832f",
       "creatorID": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "name": "Llama 3.2 Instruct 1B",
@@ -7717,12 +8078,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 28.7,
-        "artificial_analysis_strategy_and_ops_index": 35.9,
-        "artificial_analysis_legal_index": 27.5,
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 36,
+        "artificial_analysis_legal_index": 28,
         "artificial_analysis_healthcare_and_medical_index": 30,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 30.3
+        "artificial_analysis_economics_index": 30
       }
     },
     {
@@ -7755,12 +8116,12 @@
         "artificial_analysis_intelligence_index": 9,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 21.2,
-        "artificial_analysis_strategy_and_ops_index": 12.7,
+        "artificial_analysis_finance_and_accounting_index": 21,
+        "artificial_analysis_strategy_and_ops_index": 13,
         "artificial_analysis_legal_index": 21,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 19.6,
-        "artificial_analysis_economics_index": 21.6
+        "artificial_analysis_engineering_index": 20,
+        "artificial_analysis_economics_index": 22
       }
     },
     {
@@ -7847,15 +8208,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 52.4,
+        "artificial_analysis_intelligence_index": 52,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 51.6,
-        "artificial_analysis_strategy_and_ops_index": 56.3,
-        "artificial_analysis_legal_index": 48.8,
+        "artificial_analysis_finance_and_accounting_index": 52,
+        "artificial_analysis_strategy_and_ops_index": 56,
+        "artificial_analysis_legal_index": 49,
         "artificial_analysis_healthcare_and_medical_index": 48,
         "artificial_analysis_engineering_index": 56,
-        "artificial_analysis_economics_index": 51.1
+        "artificial_analysis_economics_index": 51
       }
     },
     {
@@ -7885,15 +8246,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.1,
+        "artificial_analysis_intelligence_index": 23,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 30.4,
-        "artificial_analysis_strategy_and_ops_index": 41.1,
-        "artificial_analysis_legal_index": 27.5,
+        "artificial_analysis_finance_and_accounting_index": 30,
+        "artificial_analysis_strategy_and_ops_index": 41,
+        "artificial_analysis_legal_index": 28,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 29.8,
-        "artificial_analysis_economics_index": 29.3
+        "artificial_analysis_engineering_index": 30,
+        "artificial_analysis_economics_index": 29
       }
     },
     {
@@ -7970,6 +8331,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "857c2ff4-8bc6-4ee3-9001-9d33dec2f3d3",
+      "creatorID": "d5913d27-143c-48be-96b0-8d534047cb5c",
+      "name": "Mi:dm K 3.0 Pro",
+      "slug": "midm-k-3-0-pro",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 11,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 23,
+        "artificial_analysis_strategy_and_ops_index": 19,
+        "artificial_analysis_legal_index": 22,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 21,
+        "artificial_analysis_economics_index": 22
       }
     },
     {
@@ -8113,15 +8493,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 26.9,
+        "artificial_analysis_intelligence_index": 27,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 41.2,
-        "artificial_analysis_strategy_and_ops_index": 41.7,
-        "artificial_analysis_legal_index": 42.4,
+        "artificial_analysis_finance_and_accounting_index": 41,
+        "artificial_analysis_strategy_and_ops_index": 42,
+        "artificial_analysis_legal_index": 42,
         "artificial_analysis_healthcare_and_medical_index": 39,
-        "artificial_analysis_engineering_index": 36.3,
-        "artificial_analysis_economics_index": 37.9
+        "artificial_analysis_engineering_index": 36,
+        "artificial_analysis_economics_index": 38
       }
     },
     {
@@ -8208,15 +8588,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 30.7,
+        "artificial_analysis_intelligence_index": 31,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.4,
-        "artificial_analysis_strategy_and_ops_index": 46.5,
-        "artificial_analysis_legal_index": 41.7,
-        "artificial_analysis_healthcare_and_medical_index": 38.3,
-        "artificial_analysis_engineering_index": 38.7,
-        "artificial_analysis_economics_index": 40.1
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 47,
+        "artificial_analysis_legal_index": 42,
+        "artificial_analysis_healthcare_and_medical_index": 38,
+        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_economics_index": 40
       }
     },
     {
@@ -8255,6 +8635,44 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "8b911410-c083-4fc9-99a1-333b89c2bfa8",
+      "creatorID": "ef5ce458-9986-4652-915a-e31fac5506b0",
+      "name": "MAI Code 2.1 (Max)",
+      "slug": "mai-code-2-1",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": null,
+        "artificial_analysis_strategy_and_ops_index": null,
+        "artificial_analysis_legal_index": null,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": null,
+        "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+      "creatorID": "e67e56e3-15cd-43db-b679-da4660a69f41",
+      "name": "GPT-6.3 Astra (Medium)",
+      "slug": "gpt-6-3-astra-medium",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 57,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 55,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 53,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 60,
+        "artificial_analysis_economics_index": 54
       }
     },
     {
@@ -8344,12 +8762,12 @@
         "artificial_analysis_intelligence_index": 57,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 54.5,
-        "artificial_analysis_strategy_and_ops_index": 57.3,
-        "artificial_analysis_legal_index": 52.7,
-        "artificial_analysis_healthcare_and_medical_index": 50.2,
-        "artificial_analysis_engineering_index": 59.9,
-        "artificial_analysis_economics_index": 52.8
+        "artificial_analysis_finance_and_accounting_index": 55,
+        "artificial_analysis_strategy_and_ops_index": 57,
+        "artificial_analysis_legal_index": 53,
+        "artificial_analysis_healthcare_and_medical_index": 50,
+        "artificial_analysis_engineering_index": 60,
+        "artificial_analysis_economics_index": 53
       }
     },
     {
@@ -8369,6 +8787,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
+      "creatorID": "7399e4ac-f64d-4be6-b649-2fc20756839f",
+      "name": "MiniCPM5-15B-A2.5B",
+      "slug": "minicpm5-15b-a2-5b",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 11,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 25,
+        "artificial_analysis_strategy_and_ops_index": 23,
+        "artificial_analysis_legal_index": 21,
+        "artificial_analysis_healthcare_and_medical_index": 19,
+        "artificial_analysis_engineering_index": 20,
+        "artificial_analysis_economics_index": 23
       }
     },
     {
@@ -8401,12 +8838,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 41.3,
-        "artificial_analysis_strategy_and_ops_index": 44.4,
+        "artificial_analysis_finance_and_accounting_index": 41,
+        "artificial_analysis_strategy_and_ops_index": 44,
         "artificial_analysis_legal_index": 37,
         "artificial_analysis_healthcare_and_medical_index": 39,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 37.3
+        "artificial_analysis_economics_index": 37
       }
     },
     {
@@ -8512,15 +8949,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 13.9,
+        "artificial_analysis_intelligence_index": 14,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 29.1,
-        "artificial_analysis_strategy_and_ops_index": 28.4,
-        "artificial_analysis_legal_index": 24.3,
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 28,
+        "artificial_analysis_legal_index": 24,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 23.3,
-        "artificial_analysis_economics_index": 27.3
+        "artificial_analysis_engineering_index": 23,
+        "artificial_analysis_economics_index": 27
       }
     },
     {
@@ -8531,15 +8968,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 60.1,
+        "artificial_analysis_intelligence_index": 60,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 62.6,
-        "artificial_analysis_strategy_and_ops_index": 60.9,
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 61,
         "artificial_analysis_legal_index": 62,
-        "artificial_analysis_healthcare_and_medical_index": 56.8,
-        "artificial_analysis_engineering_index": 65.4,
-        "artificial_analysis_economics_index": 59.6
+        "artificial_analysis_healthcare_and_medical_index": 57,
+        "artificial_analysis_engineering_index": 65,
+        "artificial_analysis_economics_index": 60
       }
     },
     {
@@ -8835,15 +9272,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 49.9,
+        "artificial_analysis_intelligence_index": 50,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 48.5,
-        "artificial_analysis_strategy_and_ops_index": 54.1,
-        "artificial_analysis_legal_index": 47.4,
-        "artificial_analysis_healthcare_and_medical_index": 47.4,
-        "artificial_analysis_engineering_index": 53.8,
-        "artificial_analysis_economics_index": 48.4
+        "artificial_analysis_finance_and_accounting_index": 49,
+        "artificial_analysis_strategy_and_ops_index": 54,
+        "artificial_analysis_legal_index": 47,
+        "artificial_analysis_healthcare_and_medical_index": 47,
+        "artificial_analysis_engineering_index": 54,
+        "artificial_analysis_economics_index": 48
       }
     },
     {
@@ -8930,15 +9367,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36.6,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 48.8,
-        "artificial_analysis_strategy_and_ops_index": 50.3,
-        "artificial_analysis_legal_index": 45.2,
-        "artificial_analysis_healthcare_and_medical_index": 43.6,
-        "artificial_analysis_engineering_index": 44.1,
-        "artificial_analysis_economics_index": 46.9
+        "artificial_analysis_finance_and_accounting_index": 49,
+        "artificial_analysis_strategy_and_ops_index": 50,
+        "artificial_analysis_legal_index": 45,
+        "artificial_analysis_healthcare_and_medical_index": 44,
+        "artificial_analysis_engineering_index": 44,
+        "artificial_analysis_economics_index": 47
       }
     },
     {
@@ -8968,15 +9405,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 28.5,
+        "artificial_analysis_intelligence_index": 28,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 39,
-        "artificial_analysis_strategy_and_ops_index": 44.5,
-        "artificial_analysis_legal_index": 35.1,
-        "artificial_analysis_healthcare_and_medical_index": 36.4,
-        "artificial_analysis_engineering_index": 32.9,
-        "artificial_analysis_economics_index": 36.1
+        "artificial_analysis_strategy_and_ops_index": 44,
+        "artificial_analysis_legal_index": 35,
+        "artificial_analysis_healthcare_and_medical_index": 36,
+        "artificial_analysis_engineering_index": 33,
+        "artificial_analysis_economics_index": 36
       }
     },
     {
@@ -8990,12 +9427,12 @@
         "artificial_analysis_intelligence_index": 50,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 53.5,
-        "artificial_analysis_strategy_and_ops_index": 56.4,
-        "artificial_analysis_legal_index": 53.7,
-        "artificial_analysis_healthcare_and_medical_index": 50.5,
-        "artificial_analysis_engineering_index": 57.3,
-        "artificial_analysis_economics_index": 56.3
+        "artificial_analysis_finance_and_accounting_index": 54,
+        "artificial_analysis_strategy_and_ops_index": 56,
+        "artificial_analysis_legal_index": 54,
+        "artificial_analysis_healthcare_and_medical_index": 51,
+        "artificial_analysis_engineering_index": 57,
+        "artificial_analysis_economics_index": 56
       }
     },
     {
@@ -9006,15 +9443,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 59.8,
+        "artificial_analysis_intelligence_index": 60,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 63.3,
-        "artificial_analysis_strategy_and_ops_index": 62.2,
-        "artificial_analysis_legal_index": 63.3,
-        "artificial_analysis_healthcare_and_medical_index": 58.7,
-        "artificial_analysis_engineering_index": 65.1,
-        "artificial_analysis_economics_index": 60.6
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 62,
+        "artificial_analysis_legal_index": 63,
+        "artificial_analysis_healthcare_and_medical_index": 59,
+        "artificial_analysis_engineering_index": 65,
+        "artificial_analysis_economics_index": 61
       }
     },
     {
@@ -9028,12 +9465,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 16.2,
+        "artificial_analysis_finance_and_accounting_index": 16,
         "artificial_analysis_strategy_and_ops_index": 19,
-        "artificial_analysis_legal_index": 15.2,
-        "artificial_analysis_healthcare_and_medical_index": 17.4,
+        "artificial_analysis_legal_index": 15,
+        "artificial_analysis_healthcare_and_medical_index": 17,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 18.2
+        "artificial_analysis_economics_index": 18
       }
     },
     {
@@ -9101,15 +9538,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 47.2,
+        "artificial_analysis_intelligence_index": 47,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 49.6,
-        "artificial_analysis_strategy_and_ops_index": 53.8,
-        "artificial_analysis_legal_index": 49.8,
-        "artificial_analysis_healthcare_and_medical_index": 47.9,
-        "artificial_analysis_engineering_index": 54.3,
-        "artificial_analysis_economics_index": 52.3
+        "artificial_analysis_finance_and_accounting_index": 50,
+        "artificial_analysis_strategy_and_ops_index": 54,
+        "artificial_analysis_legal_index": 50,
+        "artificial_analysis_healthcare_and_medical_index": 48,
+        "artificial_analysis_engineering_index": 54,
+        "artificial_analysis_economics_index": 52
       }
     },
     {
@@ -9161,12 +9598,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 31.4,
-        "artificial_analysis_strategy_and_ops_index": 39.8,
-        "artificial_analysis_legal_index": 30.5,
+        "artificial_analysis_finance_and_accounting_index": 31,
+        "artificial_analysis_strategy_and_ops_index": 40,
+        "artificial_analysis_legal_index": 31,
         "artificial_analysis_healthcare_and_medical_index": 33,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 33.5
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -9177,15 +9614,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 2.7,
+        "artificial_analysis_intelligence_index": 3,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 8.7,
-        "artificial_analysis_strategy_and_ops_index": 3.4,
-        "artificial_analysis_legal_index": 7.3,
+        "artificial_analysis_finance_and_accounting_index": 9,
+        "artificial_analysis_strategy_and_ops_index": 3,
+        "artificial_analysis_legal_index": 7,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 7.5,
-        "artificial_analysis_economics_index": 9.3
+        "artificial_analysis_engineering_index": 8,
+        "artificial_analysis_economics_index": 9
       }
     },
     {
@@ -9215,14 +9652,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 1.8,
+        "artificial_analysis_intelligence_index": 2,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 4.4,
-        "artificial_analysis_strategy_and_ops_index": 2.7,
-        "artificial_analysis_legal_index": 4.8,
+        "artificial_analysis_finance_and_accounting_index": 4,
+        "artificial_analysis_strategy_and_ops_index": 3,
+        "artificial_analysis_legal_index": 5,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 5.9,
+        "artificial_analysis_engineering_index": 6,
         "artificial_analysis_economics_index": 5
       }
     },
@@ -9310,15 +9747,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 57.3,
+        "artificial_analysis_intelligence_index": 57,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 57.2,
-        "artificial_analysis_strategy_and_ops_index": 59.4,
+        "artificial_analysis_finance_and_accounting_index": 57,
+        "artificial_analysis_strategy_and_ops_index": 59,
         "artificial_analysis_legal_index": 55,
-        "artificial_analysis_healthcare_and_medical_index": 53.3,
-        "artificial_analysis_engineering_index": 61.2,
-        "artificial_analysis_economics_index": 57.4
+        "artificial_analysis_healthcare_and_medical_index": 53,
+        "artificial_analysis_engineering_index": 61,
+        "artificial_analysis_economics_index": 57
       }
     },
     {
@@ -9386,15 +9823,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 46.3,
+        "artificial_analysis_intelligence_index": 46,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 50.6,
-        "artificial_analysis_strategy_and_ops_index": 53.3,
+        "artificial_analysis_finance_and_accounting_index": 51,
+        "artificial_analysis_strategy_and_ops_index": 53,
         "artificial_analysis_legal_index": 49,
-        "artificial_analysis_healthcare_and_medical_index": 45.8,
-        "artificial_analysis_engineering_index": 52.1,
-        "artificial_analysis_economics_index": 49.6
+        "artificial_analysis_healthcare_and_medical_index": 46,
+        "artificial_analysis_engineering_index": 52,
+        "artificial_analysis_economics_index": 50
       }
     },
     {
@@ -9443,15 +9880,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 43.5,
+        "artificial_analysis_intelligence_index": 43,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 48.1,
-        "artificial_analysis_strategy_and_ops_index": 49.9,
-        "artificial_analysis_legal_index": 47.7,
+        "artificial_analysis_finance_and_accounting_index": 48,
+        "artificial_analysis_strategy_and_ops_index": 50,
+        "artificial_analysis_legal_index": 48,
         "artificial_analysis_healthcare_and_medical_index": 45,
-        "artificial_analysis_engineering_index": 49.9,
-        "artificial_analysis_economics_index": 47.4
+        "artificial_analysis_engineering_index": 50,
+        "artificial_analysis_economics_index": 47
       }
     },
     {
@@ -9538,15 +9975,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 7.4,
+        "artificial_analysis_intelligence_index": 7,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 19.4,
-        "artificial_analysis_strategy_and_ops_index": 11.2,
+        "artificial_analysis_finance_and_accounting_index": 19,
+        "artificial_analysis_strategy_and_ops_index": 11,
         "artificial_analysis_legal_index": 18,
-        "artificial_analysis_healthcare_and_medical_index": 12.1,
+        "artificial_analysis_healthcare_and_medical_index": 12,
         "artificial_analysis_engineering_index": 17,
-        "artificial_analysis_economics_index": 19.1
+        "artificial_analysis_economics_index": 19
       }
     },
     {
@@ -9585,6 +10022,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
+      "creatorID": "a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826",
+      "name": "Tencent Hy4 Flash",
+      "slug": "tencent-hy4-flash",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 24,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 30,
+        "artificial_analysis_strategy_and_ops_index": 42,
+        "artificial_analysis_legal_index": 25,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 30,
+        "artificial_analysis_economics_index": 29
       }
     },
     {
@@ -9633,15 +10089,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 40.6,
+        "artificial_analysis_intelligence_index": 41,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.3,
-        "artificial_analysis_strategy_and_ops_index": 48.4,
-        "artificial_analysis_legal_index": 40.2,
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 48,
+        "artificial_analysis_legal_index": 40,
         "artificial_analysis_healthcare_and_medical_index": 41,
-        "artificial_analysis_engineering_index": 44.4,
-        "artificial_analysis_economics_index": 41.5
+        "artificial_analysis_engineering_index": 44,
+        "artificial_analysis_economics_index": 41
       }
     },
     {
@@ -10016,12 +10472,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 14.8,
-        "artificial_analysis_strategy_and_ops_index": 6.9,
-        "artificial_analysis_legal_index": 14.6,
+        "artificial_analysis_finance_and_accounting_index": 15,
+        "artificial_analysis_strategy_and_ops_index": 7,
+        "artificial_analysis_legal_index": 15,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 14.6
+        "artificial_analysis_economics_index": 15
       }
     },
     {
@@ -10089,15 +10545,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 24.6,
+        "artificial_analysis_intelligence_index": 25,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 34.9,
+        "artificial_analysis_finance_and_accounting_index": 35,
         "artificial_analysis_strategy_and_ops_index": 33,
-        "artificial_analysis_legal_index": 32.6,
-        "artificial_analysis_healthcare_and_medical_index": 30.7,
-        "artificial_analysis_engineering_index": 31.8,
-        "artificial_analysis_economics_index": 34.1
+        "artificial_analysis_legal_index": 33,
+        "artificial_analysis_healthcare_and_medical_index": 31,
+        "artificial_analysis_engineering_index": 32,
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -10146,15 +10602,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 20.1,
+        "artificial_analysis_intelligence_index": 20,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 35.5,
+        "artificial_analysis_finance_and_accounting_index": 36,
         "artificial_analysis_strategy_and_ops_index": 39,
-        "artificial_analysis_legal_index": 33.2,
-        "artificial_analysis_healthcare_and_medical_index": 34.6,
-        "artificial_analysis_engineering_index": 28.1,
-        "artificial_analysis_economics_index": 33.7
+        "artificial_analysis_legal_index": 33,
+        "artificial_analysis_healthcare_and_medical_index": 35,
+        "artificial_analysis_engineering_index": 28,
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -10222,15 +10678,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 51.4,
+        "artificial_analysis_intelligence_index": 51,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 49,
         "artificial_analysis_strategy_and_ops_index": 50,
-        "artificial_analysis_legal_index": 46.4,
-        "artificial_analysis_healthcare_and_medical_index": 44.7,
-        "artificial_analysis_engineering_index": 54.8,
-        "artificial_analysis_economics_index": 48.5
+        "artificial_analysis_legal_index": 46,
+        "artificial_analysis_healthcare_and_medical_index": 45,
+        "artificial_analysis_engineering_index": 55,
+        "artificial_analysis_economics_index": 48
       }
     },
     {
@@ -10241,15 +10697,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 33.7,
+        "artificial_analysis_intelligence_index": 34,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 45,
-        "artificial_analysis_strategy_and_ops_index": 47.3,
+        "artificial_analysis_strategy_and_ops_index": 47,
         "artificial_analysis_legal_index": 41,
-        "artificial_analysis_healthcare_and_medical_index": 40.8,
-        "artificial_analysis_engineering_index": 39.3,
-        "artificial_analysis_economics_index": 42.5
+        "artificial_analysis_healthcare_and_medical_index": 41,
+        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_economics_index": 43
       }
     },
     {
@@ -10279,15 +10735,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.7,
+        "artificial_analysis_intelligence_index": 55,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 55.8,
-        "artificial_analysis_strategy_and_ops_index": 58.1,
-        "artificial_analysis_legal_index": 52.2,
-        "artificial_analysis_healthcare_and_medical_index": 54.2,
-        "artificial_analysis_engineering_index": 58.6,
-        "artificial_analysis_economics_index": 54.1
+        "artificial_analysis_finance_and_accounting_index": 56,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 52,
+        "artificial_analysis_healthcare_and_medical_index": 54,
+        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_economics_index": 54
       }
     },
     {
@@ -10355,15 +10811,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.7,
+        "artificial_analysis_intelligence_index": 55,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 56.2,
-        "artificial_analysis_strategy_and_ops_index": 57.6,
-        "artificial_analysis_legal_index": 53.7,
+        "artificial_analysis_finance_and_accounting_index": 56,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 54,
         "artificial_analysis_healthcare_and_medical_index": 52,
-        "artificial_analysis_engineering_index": 59.4,
-        "artificial_analysis_economics_index": 56.3
+        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_economics_index": 56
       }
     },
     {
@@ -10377,11 +10833,11 @@
         "artificial_analysis_intelligence_index": 19,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 34.6,
+        "artificial_analysis_finance_and_accounting_index": 35,
         "artificial_analysis_strategy_and_ops_index": 32,
-        "artificial_analysis_legal_index": 30.9,
+        "artificial_analysis_legal_index": 31,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 26.2,
+        "artificial_analysis_engineering_index": 26,
         "artificial_analysis_economics_index": 30
       }
     },
@@ -10507,15 +10963,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.2,
+        "artificial_analysis_intelligence_index": 54,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 56,
         "artificial_analysis_strategy_and_ops_index": 53,
         "artificial_analysis_legal_index": 54,
-        "artificial_analysis_healthcare_and_medical_index": 51.7,
-        "artificial_analysis_engineering_index": 60.2,
-        "artificial_analysis_economics_index": 55.2
+        "artificial_analysis_healthcare_and_medical_index": 52,
+        "artificial_analysis_engineering_index": 60,
+        "artificial_analysis_economics_index": 55
+      }
+    },
+    {
+      "id": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+      "creatorID": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+      "name": "MiniMax-M4 (High)",
+      "slug": "minimax-m4-high",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 40,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 41,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 43
       }
     },
     {
@@ -10701,7 +11176,7 @@
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": null,
-        "artificial_analysis_strategy_and_ops_index": 5.2,
+        "artificial_analysis_strategy_and_ops_index": 5,
         "artificial_analysis_legal_index": null,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
@@ -10716,15 +11191,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 44.2,
+        "artificial_analysis_intelligence_index": 44,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 49.7,
-        "artificial_analysis_strategy_and_ops_index": 53.7,
-        "artificial_analysis_legal_index": 50.9,
-        "artificial_analysis_healthcare_and_medical_index": 47.1,
-        "artificial_analysis_engineering_index": 51.3,
-        "artificial_analysis_economics_index": 50.4
+        "artificial_analysis_finance_and_accounting_index": 50,
+        "artificial_analysis_strategy_and_ops_index": 54,
+        "artificial_analysis_legal_index": 51,
+        "artificial_analysis_healthcare_and_medical_index": 47,
+        "artificial_analysis_engineering_index": 51,
+        "artificial_analysis_economics_index": 50
       }
     },
     {
@@ -10833,12 +11308,12 @@
         "artificial_analysis_intelligence_index": 11,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 21.9,
-        "artificial_analysis_strategy_and_ops_index": 17.6,
-        "artificial_analysis_legal_index": 21.7,
+        "artificial_analysis_finance_and_accounting_index": 22,
+        "artificial_analysis_strategy_and_ops_index": 18,
+        "artificial_analysis_legal_index": 22,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 20.2,
-        "artificial_analysis_economics_index": 23.8
+        "artificial_analysis_engineering_index": 20,
+        "artificial_analysis_economics_index": 24
       }
     },
     {
@@ -10849,15 +11324,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 17.8,
+        "artificial_analysis_intelligence_index": 18,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 32.2,
-        "artificial_analysis_strategy_and_ops_index": 32.9,
-        "artificial_analysis_legal_index": 28.9,
-        "artificial_analysis_healthcare_and_medical_index": 29.5,
-        "artificial_analysis_engineering_index": 26.6,
-        "artificial_analysis_economics_index": 30.1
+        "artificial_analysis_finance_and_accounting_index": 32,
+        "artificial_analysis_strategy_and_ops_index": 33,
+        "artificial_analysis_legal_index": 29,
+        "artificial_analysis_healthcare_and_medical_index": 29,
+        "artificial_analysis_engineering_index": 27,
+        "artificial_analysis_economics_index": 30
       }
     },
     {
@@ -10868,15 +11343,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 25.6,
+        "artificial_analysis_intelligence_index": 26,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 35.9,
-        "artificial_analysis_strategy_and_ops_index": 41.7,
-        "artificial_analysis_legal_index": 36.9,
-        "artificial_analysis_healthcare_and_medical_index": 37.3,
-        "artificial_analysis_engineering_index": 33.3,
-        "artificial_analysis_economics_index": 34.7
+        "artificial_analysis_finance_and_accounting_index": 36,
+        "artificial_analysis_strategy_and_ops_index": 42,
+        "artificial_analysis_legal_index": 37,
+        "artificial_analysis_healthcare_and_medical_index": 37,
+        "artificial_analysis_engineering_index": 33,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -10982,15 +11457,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 32.2,
+        "artificial_analysis_intelligence_index": 32,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 34.6,
-        "artificial_analysis_strategy_and_ops_index": 45.1,
+        "artificial_analysis_finance_and_accounting_index": 35,
+        "artificial_analysis_strategy_and_ops_index": 45,
         "artificial_analysis_legal_index": 32,
         "artificial_analysis_healthcare_and_medical_index": 37,
-        "artificial_analysis_engineering_index": 36.6,
-        "artificial_analysis_economics_index": 35.7
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 36
       }
     },
     {
@@ -11096,15 +11571,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 9.7,
+        "artificial_analysis_intelligence_index": 10,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 17.2,
-        "artificial_analysis_strategy_and_ops_index": 16.8,
-        "artificial_analysis_legal_index": 16.3,
-        "artificial_analysis_healthcare_and_medical_index": 16.2,
-        "artificial_analysis_engineering_index": 18.7,
-        "artificial_analysis_economics_index": 18.6
+        "artificial_analysis_finance_and_accounting_index": 17,
+        "artificial_analysis_strategy_and_ops_index": 17,
+        "artificial_analysis_legal_index": 16,
+        "artificial_analysis_healthcare_and_medical_index": 16,
+        "artificial_analysis_engineering_index": 19,
+        "artificial_analysis_economics_index": 19
       }
     },
     {
@@ -11248,15 +11723,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 28.7,
+        "artificial_analysis_intelligence_index": 29,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 39.5,
-        "artificial_analysis_strategy_and_ops_index": 48.4,
-        "artificial_analysis_legal_index": 33.9,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 48,
+        "artificial_analysis_legal_index": 34,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 34.4,
-        "artificial_analysis_economics_index": 35.3
+        "artificial_analysis_engineering_index": 34,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -11324,15 +11799,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 38.1,
+        "artificial_analysis_intelligence_index": 38,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.5,
-        "artificial_analysis_strategy_and_ops_index": 45.4,
-        "artificial_analysis_legal_index": 40.5,
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 40,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 42.6,
-        "artificial_analysis_economics_index": 40.8
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 41
       }
     },
     {
@@ -11362,15 +11837,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 44.1,
+        "artificial_analysis_intelligence_index": 44,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 47.5,
-        "artificial_analysis_strategy_and_ops_index": 52.1,
-        "artificial_analysis_legal_index": 46.3,
-        "artificial_analysis_healthcare_and_medical_index": 45.1,
-        "artificial_analysis_engineering_index": 48.9,
-        "artificial_analysis_economics_index": 47.7
+        "artificial_analysis_finance_and_accounting_index": 47,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 46,
+        "artificial_analysis_healthcare_and_medical_index": 45,
+        "artificial_analysis_engineering_index": 49,
+        "artificial_analysis_economics_index": 48
+      }
+    },
+    {
+      "id": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
+      "creatorID": "64ff7f06-c6fb-42ea-ba24-9cd103ab2d61",
+      "name": "Solar Mini 4.5",
+      "slug": "solar-mini-4-5",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 24,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 44,
+        "artificial_analysis_legal_index": 33,
+        "artificial_analysis_healthcare_and_medical_index": 35,
+        "artificial_analysis_engineering_index": 32,
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -11479,11 +11973,11 @@
         "artificial_analysis_intelligence_index": 6,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 16.8,
-        "artificial_analysis_strategy_and_ops_index": 8.7,
-        "artificial_analysis_legal_index": 16.1,
+        "artificial_analysis_finance_and_accounting_index": 17,
+        "artificial_analysis_strategy_and_ops_index": 9,
+        "artificial_analysis_legal_index": 16,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 16.3,
+        "artificial_analysis_engineering_index": 16,
         "artificial_analysis_economics_index": 16
       }
     },
@@ -11609,14 +12103,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 29.4,
+        "artificial_analysis_intelligence_index": 29,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 37.9,
-        "artificial_analysis_strategy_and_ops_index": 42.2,
-        "artificial_analysis_legal_index": 37.3,
+        "artificial_analysis_finance_and_accounting_index": 38,
+        "artificial_analysis_strategy_and_ops_index": 42,
+        "artificial_analysis_legal_index": 37,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 35.2,
+        "artificial_analysis_engineering_index": 35,
         "artificial_analysis_economics_index": 36
       }
     },
@@ -11704,15 +12198,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.1,
+        "artificial_analysis_intelligence_index": 23,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 31.2,
+        "artificial_analysis_finance_and_accounting_index": 31,
         "artificial_analysis_strategy_and_ops_index": 38,
-        "artificial_analysis_legal_index": 27.7,
+        "artificial_analysis_legal_index": 28,
         "artificial_analysis_healthcare_and_medical_index": 31,
-        "artificial_analysis_engineering_index": 28.3,
-        "artificial_analysis_economics_index": 28.6
+        "artificial_analysis_engineering_index": 28,
+        "artificial_analysis_economics_index": 29
       }
     },
     {
@@ -11745,12 +12239,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 22.8,
-        "artificial_analysis_strategy_and_ops_index": 28.1,
-        "artificial_analysis_legal_index": 22.3,
-        "artificial_analysis_healthcare_and_medical_index": 24.1,
+        "artificial_analysis_finance_and_accounting_index": 23,
+        "artificial_analysis_strategy_and_ops_index": 28,
+        "artificial_analysis_legal_index": 22,
+        "artificial_analysis_healthcare_and_medical_index": 24,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 24.8
+        "artificial_analysis_economics_index": 25
       }
     },
     {
@@ -11761,15 +12255,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 45.7,
+        "artificial_analysis_intelligence_index": 46,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 45.1,
-        "artificial_analysis_strategy_and_ops_index": 48.6,
-        "artificial_analysis_legal_index": 45.6,
-        "artificial_analysis_healthcare_and_medical_index": 41.9,
-        "artificial_analysis_engineering_index": 50.5,
-        "artificial_analysis_economics_index": 43.6
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 46,
+        "artificial_analysis_healthcare_and_medical_index": 42,
+        "artificial_analysis_engineering_index": 51,
+        "artificial_analysis_economics_index": 44
       }
     },
     {
@@ -11799,15 +12293,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 4.4,
+        "artificial_analysis_intelligence_index": 4,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 8.2,
-        "artificial_analysis_strategy_and_ops_index": 6.9,
-        "artificial_analysis_legal_index": 7.3,
+        "artificial_analysis_finance_and_accounting_index": 8,
+        "artificial_analysis_strategy_and_ops_index": 7,
+        "artificial_analysis_legal_index": 7,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 11.9,
-        "artificial_analysis_economics_index": 9.5
+        "artificial_analysis_engineering_index": 12,
+        "artificial_analysis_economics_index": 10
       }
     },
     {
@@ -11837,15 +12331,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 31.6,
+        "artificial_analysis_intelligence_index": 32,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.1,
-        "artificial_analysis_strategy_and_ops_index": 47.4,
-        "artificial_analysis_legal_index": 35.8,
-        "artificial_analysis_healthcare_and_medical_index": 39.3,
-        "artificial_analysis_engineering_index": 37.5,
-        "artificial_analysis_economics_index": 37.3
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 47,
+        "artificial_analysis_legal_index": 36,
+        "artificial_analysis_healthcare_and_medical_index": 39,
+        "artificial_analysis_engineering_index": 38,
+        "artificial_analysis_economics_index": 37
       }
     },
     {
@@ -11856,15 +12350,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.8,
+        "artificial_analysis_intelligence_index": 55,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 54.8,
+        "artificial_analysis_finance_and_accounting_index": 55,
         "artificial_analysis_strategy_and_ops_index": 58,
-        "artificial_analysis_legal_index": 51.4,
-        "artificial_analysis_healthcare_and_medical_index": 51.2,
-        "artificial_analysis_engineering_index": 58.7,
-        "artificial_analysis_economics_index": 54.7
+        "artificial_analysis_legal_index": 51,
+        "artificial_analysis_healthcare_and_medical_index": 51,
+        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_economics_index": 55
       }
     },
     {
@@ -11951,15 +12445,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 53.9,
+        "artificial_analysis_intelligence_index": 54,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 58.3,
-        "artificial_analysis_strategy_and_ops_index": 61.2,
-        "artificial_analysis_legal_index": 57.1,
+        "artificial_analysis_finance_and_accounting_index": 58,
+        "artificial_analysis_strategy_and_ops_index": 61,
+        "artificial_analysis_legal_index": 57,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 61.5,
-        "artificial_analysis_economics_index": 58.4
+        "artificial_analysis_engineering_index": 62,
+        "artificial_analysis_economics_index": 58
       }
     },
     {
@@ -12077,6 +12571,25 @@
       }
     },
     {
+      "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
+      "creatorID": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
+      "name": "Amazon Ergo",
+      "slug": "amazon-ergo",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 38,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 48,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 42,
+        "artificial_analysis_healthcare_and_medical_index": 46,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 41
+      }
+    },
+    {
       "id": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
       "creatorID": "a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826",
       "name": "Tencent Hy4",
@@ -12084,15 +12597,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 34.6,
+        "artificial_analysis_intelligence_index": 35,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 38,
-        "artificial_analysis_strategy_and_ops_index": 48.7,
-        "artificial_analysis_legal_index": 35.4,
-        "artificial_analysis_healthcare_and_medical_index": 42.9,
-        "artificial_analysis_engineering_index": 41.1,
-        "artificial_analysis_economics_index": 38.3
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 35,
+        "artificial_analysis_healthcare_and_medical_index": 43,
+        "artificial_analysis_engineering_index": 41,
+        "artificial_analysis_economics_index": 38
       }
     },
     {
@@ -12134,6 +12647,25 @@
       }
     },
     {
+      "id": "d3592abd-9b12-48be-abef-69e77074771c",
+      "creatorID": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "slug": "qwen4-35b-a3b-non-reasoning",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 14,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 29,
+        "artificial_analysis_strategy_and_ops_index": 24,
+        "artificial_analysis_legal_index": 26,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 20,
+        "artificial_analysis_economics_index": 27
+      }
+    },
+    {
       "id": "d366dfa1-d940-4788-aa73-d298c45699b3",
       "creatorID": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "name": "Gemini 4 Argon (High)",
@@ -12141,15 +12673,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 50.5,
+        "artificial_analysis_intelligence_index": 51,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 55.9,
-        "artificial_analysis_strategy_and_ops_index": 57.2,
-        "artificial_analysis_legal_index": 54.6,
-        "artificial_analysis_healthcare_and_medical_index": 51.3,
-        "artificial_analysis_engineering_index": 57.4,
-        "artificial_analysis_economics_index": 52.6
+        "artificial_analysis_finance_and_accounting_index": 56,
+        "artificial_analysis_strategy_and_ops_index": 57,
+        "artificial_analysis_legal_index": 55,
+        "artificial_analysis_healthcare_and_medical_index": 51,
+        "artificial_analysis_engineering_index": 57,
+        "artificial_analysis_economics_index": 53
       }
     },
     {
@@ -12217,15 +12749,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 29.1,
+        "artificial_analysis_intelligence_index": 29,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 39.1,
-        "artificial_analysis_strategy_and_ops_index": 50.8,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 51,
         "artificial_analysis_legal_index": 33,
-        "artificial_analysis_healthcare_and_medical_index": 36.8,
-        "artificial_analysis_engineering_index": 34.3,
-        "artificial_analysis_economics_index": 37.4
+        "artificial_analysis_healthcare_and_medical_index": 37,
+        "artificial_analysis_engineering_index": 34,
+        "artificial_analysis_economics_index": 37
       }
     },
     {
@@ -12255,15 +12787,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 24.1,
+        "artificial_analysis_intelligence_index": 24,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 36.4,
-        "artificial_analysis_strategy_and_ops_index": 40.2,
-        "artificial_analysis_legal_index": 33.1,
+        "artificial_analysis_finance_and_accounting_index": 36,
+        "artificial_analysis_strategy_and_ops_index": 40,
+        "artificial_analysis_legal_index": 33,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 30.8,
-        "artificial_analysis_economics_index": 34.4
+        "artificial_analysis_engineering_index": 31,
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -12274,15 +12806,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 12.6,
+        "artificial_analysis_intelligence_index": 13,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 19.7,
-        "artificial_analysis_strategy_and_ops_index": 27.6,
-        "artificial_analysis_legal_index": 19.1,
+        "artificial_analysis_finance_and_accounting_index": 20,
+        "artificial_analysis_strategy_and_ops_index": 28,
+        "artificial_analysis_legal_index": 19,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 18.2,
-        "artificial_analysis_economics_index": 19.1
+        "artificial_analysis_engineering_index": 18,
+        "artificial_analysis_economics_index": 19
       }
     },
     {
@@ -12315,10 +12847,10 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 46.2,
-        "artificial_analysis_strategy_and_ops_index": 47.9,
-        "artificial_analysis_legal_index": 43.2,
-        "artificial_analysis_healthcare_and_medical_index": 42.4,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 48,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": 42,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": 44
       }
@@ -12410,11 +12942,11 @@
         "artificial_analysis_intelligence_index": 31,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 47.6,
-        "artificial_analysis_strategy_and_ops_index": 52.8,
-        "artificial_analysis_legal_index": 43.5,
-        "artificial_analysis_healthcare_and_medical_index": 44.1,
-        "artificial_analysis_engineering_index": 37.4,
+        "artificial_analysis_finance_and_accounting_index": 48,
+        "artificial_analysis_strategy_and_ops_index": 53,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": 44,
+        "artificial_analysis_engineering_index": 37,
         "artificial_analysis_economics_index": 42
       }
     },
@@ -12445,15 +12977,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 4.8,
+        "artificial_analysis_intelligence_index": 5,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 14.3,
-        "artificial_analysis_strategy_and_ops_index": 5.9,
-        "artificial_analysis_legal_index": 13.2,
+        "artificial_analysis_finance_and_accounting_index": 14,
+        "artificial_analysis_strategy_and_ops_index": 6,
+        "artificial_analysis_legal_index": 13,
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": 13,
-        "artificial_analysis_economics_index": 14.3
+        "artificial_analysis_economics_index": 14
       }
     },
     {
@@ -12578,14 +13110,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 20.1,
+        "artificial_analysis_intelligence_index": 20,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 35.3,
-        "artificial_analysis_strategy_and_ops_index": 35.2,
+        "artificial_analysis_finance_and_accounting_index": 35,
+        "artificial_analysis_strategy_and_ops_index": 35,
         "artificial_analysis_legal_index": 31,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 27.6,
+        "artificial_analysis_engineering_index": 28,
         "artificial_analysis_economics_index": 33
       }
     },
@@ -12616,14 +13148,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.1,
+        "artificial_analysis_intelligence_index": 54,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 58.1,
-        "artificial_analysis_strategy_and_ops_index": 57.7,
-        "artificial_analysis_legal_index": 56.7,
-        "artificial_analysis_healthcare_and_medical_index": 53.3,
-        "artificial_analysis_engineering_index": 60.2,
+        "artificial_analysis_finance_and_accounting_index": 58,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 57,
+        "artificial_analysis_healthcare_and_medical_index": 53,
+        "artificial_analysis_engineering_index": 60,
         "artificial_analysis_economics_index": 55
       }
     },
@@ -12638,11 +13170,11 @@
         "artificial_analysis_intelligence_index": 51,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 56.1,
-        "artificial_analysis_strategy_and_ops_index": 55.4,
-        "artificial_analysis_legal_index": 54.8,
-        "artificial_analysis_healthcare_and_medical_index": 52.4,
-        "artificial_analysis_engineering_index": 57.1,
+        "artificial_analysis_finance_and_accounting_index": 56,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 55,
+        "artificial_analysis_healthcare_and_medical_index": 52,
+        "artificial_analysis_engineering_index": 57,
         "artificial_analysis_economics_index": 53
       }
     },
@@ -12707,7 +13239,7 @@
       "id": "dbe7c625-3100-4463-b479-a228c41f75dd",
       "creatorID": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "name": "DeepSeek V4.1 Flash (Max)",
-      "slug": "deepseek-v4-1-flash",
+      "slug": "deepseek-v4-1-flash-0910",
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
@@ -12730,14 +13262,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36.1,
+        "artificial_analysis_intelligence_index": 36,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 44.6,
-        "artificial_analysis_strategy_and_ops_index": 48.7,
-        "artificial_analysis_legal_index": 38.5,
-        "artificial_analysis_healthcare_and_medical_index": 41.3,
-        "artificial_analysis_engineering_index": 41.8,
+        "artificial_analysis_finance_and_accounting_index": 45,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 38,
+        "artificial_analysis_healthcare_and_medical_index": 41,
+        "artificial_analysis_engineering_index": 42,
         "artificial_analysis_economics_index": 41
       }
     },
@@ -12768,15 +13300,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 4.6,
+        "artificial_analysis_intelligence_index": 5,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 11.1,
-        "artificial_analysis_strategy_and_ops_index": 9.4,
-        "artificial_analysis_legal_index": 9.7,
-        "artificial_analysis_healthcare_and_medical_index": 10.7,
-        "artificial_analysis_engineering_index": 12.2,
-        "artificial_analysis_economics_index": 11.6
+        "artificial_analysis_finance_and_accounting_index": 11,
+        "artificial_analysis_strategy_and_ops_index": 9,
+        "artificial_analysis_legal_index": 10,
+        "artificial_analysis_healthcare_and_medical_index": 11,
+        "artificial_analysis_engineering_index": 12,
+        "artificial_analysis_economics_index": 12
       }
     },
     {
@@ -12815,6 +13347,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+      "creatorID": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "slug": "qwen4-35b-a3b",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 25,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 40,
+        "artificial_analysis_strategy_and_ops_index": 44,
+        "artificial_analysis_legal_index": 35,
+        "artificial_analysis_healthcare_and_medical_index": 34,
+        "artificial_analysis_engineering_index": 32,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -12920,15 +13471,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 57.5,
+        "artificial_analysis_intelligence_index": 58,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 55.7,
+        "artificial_analysis_finance_and_accounting_index": 56,
         "artificial_analysis_strategy_and_ops_index": 59,
-        "artificial_analysis_legal_index": 54.7,
-        "artificial_analysis_healthcare_and_medical_index": 55.5,
+        "artificial_analysis_legal_index": 55,
+        "artificial_analysis_healthcare_and_medical_index": 56,
         "artificial_analysis_engineering_index": 63,
-        "artificial_analysis_economics_index": 58.1
+        "artificial_analysis_economics_index": 58
       }
     },
     {
@@ -13034,15 +13585,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 54.9,
+        "artificial_analysis_intelligence_index": 55,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 56.1,
-        "artificial_analysis_strategy_and_ops_index": 57.2,
-        "artificial_analysis_legal_index": 55.1,
-        "artificial_analysis_healthcare_and_medical_index": 51.6,
+        "artificial_analysis_finance_and_accounting_index": 56,
+        "artificial_analysis_strategy_and_ops_index": 57,
+        "artificial_analysis_legal_index": 55,
+        "artificial_analysis_healthcare_and_medical_index": 52,
         "artificial_analysis_engineering_index": 60,
-        "artificial_analysis_economics_index": 55.7
+        "artificial_analysis_economics_index": 56
       }
     },
     {
@@ -13129,15 +13680,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 13.6,
+        "artificial_analysis_intelligence_index": 14,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 26.7,
-        "artificial_analysis_strategy_and_ops_index": 21.8,
-        "artificial_analysis_legal_index": 25.3,
+        "artificial_analysis_finance_and_accounting_index": 27,
+        "artificial_analysis_strategy_and_ops_index": 22,
+        "artificial_analysis_legal_index": 25,
         "artificial_analysis_healthcare_and_medical_index": 21,
-        "artificial_analysis_engineering_index": 23.5,
-        "artificial_analysis_economics_index": 26.1
+        "artificial_analysis_engineering_index": 23,
+        "artificial_analysis_economics_index": 26
       }
     },
     {
@@ -13167,15 +13718,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 30.7,
+        "artificial_analysis_intelligence_index": 31,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 44.3,
-        "artificial_analysis_strategy_and_ops_index": 43.5,
-        "artificial_analysis_legal_index": 41.6,
-        "artificial_analysis_healthcare_and_medical_index": 40.8,
-        "artificial_analysis_engineering_index": 38.9,
-        "artificial_analysis_economics_index": 43.4
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 42,
+        "artificial_analysis_healthcare_and_medical_index": 41,
+        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_economics_index": 43
       }
     },
     {
@@ -13319,15 +13870,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 34.8,
+        "artificial_analysis_intelligence_index": 35,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 44.3,
-        "artificial_analysis_strategy_and_ops_index": 45.6,
-        "artificial_analysis_legal_index": 42.9,
-        "artificial_analysis_healthcare_and_medical_index": 39.7,
-        "artificial_analysis_engineering_index": 42.6,
-        "artificial_analysis_economics_index": 43.2
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 46,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": 40,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 43
       }
     },
     {
@@ -13376,14 +13927,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 45.3,
+        "artificial_analysis_intelligence_index": 45,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 47.6,
-        "artificial_analysis_strategy_and_ops_index": 48.7,
-        "artificial_analysis_legal_index": 43.8,
+        "artificial_analysis_finance_and_accounting_index": 48,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 44,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 49.4,
+        "artificial_analysis_engineering_index": 49,
         "artificial_analysis_economics_index": 46
       }
     },
@@ -13414,15 +13965,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 20.8,
+        "artificial_analysis_intelligence_index": 21,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 28,
-        "artificial_analysis_strategy_and_ops_index": 36.6,
-        "artificial_analysis_legal_index": 26.3,
+        "artificial_analysis_strategy_and_ops_index": 37,
+        "artificial_analysis_legal_index": 26,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 28.7,
-        "artificial_analysis_economics_index": 28.5
+        "artificial_analysis_engineering_index": 29,
+        "artificial_analysis_economics_index": 28
       }
     },
     {
@@ -13433,14 +13984,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 51.7,
+        "artificial_analysis_intelligence_index": 52,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 53.7,
-        "artificial_analysis_strategy_and_ops_index": 55.7,
-        "artificial_analysis_legal_index": 51.8,
-        "artificial_analysis_healthcare_and_medical_index": 49.6,
-        "artificial_analysis_engineering_index": 56.9,
+        "artificial_analysis_finance_and_accounting_index": 54,
+        "artificial_analysis_strategy_and_ops_index": 56,
+        "artificial_analysis_legal_index": 52,
+        "artificial_analysis_healthcare_and_medical_index": 50,
+        "artificial_analysis_engineering_index": 57,
         "artificial_analysis_economics_index": 53
       }
     },
@@ -13471,15 +14022,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 49.9,
+        "artificial_analysis_intelligence_index": 50,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 55.2,
-        "artificial_analysis_strategy_and_ops_index": 57.9,
-        "artificial_analysis_legal_index": 50.7,
-        "artificial_analysis_healthcare_and_medical_index": 51.9,
-        "artificial_analysis_engineering_index": 55.2,
-        "artificial_analysis_economics_index": 54.1
+        "artificial_analysis_finance_and_accounting_index": 55,
+        "artificial_analysis_strategy_and_ops_index": 58,
+        "artificial_analysis_legal_index": 51,
+        "artificial_analysis_healthcare_and_medical_index": 52,
+        "artificial_analysis_engineering_index": 55,
+        "artificial_analysis_economics_index": 54
       }
     },
     {
@@ -13509,15 +14060,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 42.5,
+        "artificial_analysis_intelligence_index": 43,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 44.2,
-        "artificial_analysis_strategy_and_ops_index": 47.4,
-        "artificial_analysis_legal_index": 42.5,
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 47,
+        "artificial_analysis_legal_index": 42,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 46.5,
-        "artificial_analysis_economics_index": 43.1
+        "artificial_analysis_engineering_index": 47,
+        "artificial_analysis_economics_index": 43
       }
     },
     {
@@ -13528,15 +14079,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 26.1,
+        "artificial_analysis_intelligence_index": 26,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 39.1,
-        "artificial_analysis_strategy_and_ops_index": 43.3,
-        "artificial_analysis_legal_index": 34.6,
-        "artificial_analysis_healthcare_and_medical_index": 36.7,
-        "artificial_analysis_engineering_index": 33.4,
-        "artificial_analysis_economics_index": 35.6
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 43,
+        "artificial_analysis_legal_index": 35,
+        "artificial_analysis_healthcare_and_medical_index": 37,
+        "artificial_analysis_engineering_index": 33,
+        "artificial_analysis_economics_index": 36
       }
     },
     {
@@ -13566,15 +14117,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 48.3,
+        "artificial_analysis_intelligence_index": 48,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 50.7,
+        "artificial_analysis_finance_and_accounting_index": 51,
         "artificial_analysis_strategy_and_ops_index": 56,
-        "artificial_analysis_legal_index": 49.7,
-        "artificial_analysis_healthcare_and_medical_index": 51.4,
-        "artificial_analysis_engineering_index": 53.8,
-        "artificial_analysis_economics_index": 52.8
+        "artificial_analysis_legal_index": 50,
+        "artificial_analysis_healthcare_and_medical_index": 51,
+        "artificial_analysis_engineering_index": 54,
+        "artificial_analysis_economics_index": 53
       }
     },
     {
@@ -13651,6 +14202,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "ebc6fe75-1350-43c7-b456-63c3a959bdee",
+      "creatorID": "90bf1f7e-b589-4f69-8efc-bd04bbd0b494",
+      "name": "Beam 2.0 (Pre-RL Checkpoint)",
+      "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 31,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 39,
+        "artificial_analysis_strategy_and_ops_index": 47,
+        "artificial_analysis_legal_index": 34,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 35,
+        "artificial_analysis_economics_index": 35
       }
     },
     {
@@ -13794,14 +14364,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 3.8,
+        "artificial_analysis_intelligence_index": 4,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 7.8,
-        "artificial_analysis_strategy_and_ops_index": 5.5,
-        "artificial_analysis_legal_index": 8.1,
-        "artificial_analysis_healthcare_and_medical_index": 5.8,
-        "artificial_analysis_engineering_index": 11.2,
+        "artificial_analysis_finance_and_accounting_index": 8,
+        "artificial_analysis_strategy_and_ops_index": 6,
+        "artificial_analysis_legal_index": 8,
+        "artificial_analysis_healthcare_and_medical_index": 6,
+        "artificial_analysis_engineering_index": 11,
         "artificial_analysis_economics_index": 9
       }
     },
@@ -13813,15 +14383,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 41.1,
+        "artificial_analysis_intelligence_index": 41,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 51.4,
-        "artificial_analysis_strategy_and_ops_index": 51.8,
-        "artificial_analysis_legal_index": 51.4,
-        "artificial_analysis_healthcare_and_medical_index": 47.2,
+        "artificial_analysis_finance_and_accounting_index": 51,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 51,
+        "artificial_analysis_healthcare_and_medical_index": 47,
         "artificial_analysis_engineering_index": 49,
-        "artificial_analysis_economics_index": 48.4
+        "artificial_analysis_economics_index": 48
+      }
+    },
+    {
+      "id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+      "creatorID": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+      "name": "MiniMax-M4 (Low)",
+      "slug": "minimax-m4-low",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 40,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 43,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 38,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 43,
+        "artificial_analysis_economics_index": 41
       }
     },
     {
@@ -13832,15 +14421,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 32.4,
+        "artificial_analysis_intelligence_index": 32,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 42.2,
-        "artificial_analysis_strategy_and_ops_index": 49.2,
-        "artificial_analysis_legal_index": 37.7,
-        "artificial_analysis_healthcare_and_medical_index": 41.3,
-        "artificial_analysis_engineering_index": 37.5,
-        "artificial_analysis_economics_index": 38.5
+        "artificial_analysis_finance_and_accounting_index": 42,
+        "artificial_analysis_strategy_and_ops_index": 49,
+        "artificial_analysis_legal_index": 38,
+        "artificial_analysis_healthcare_and_medical_index": 41,
+        "artificial_analysis_engineering_index": 37,
+        "artificial_analysis_economics_index": 38
       }
     },
     {
@@ -13889,15 +14478,34 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 23.4,
+        "artificial_analysis_intelligence_index": 23,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 36.8,
-        "artificial_analysis_strategy_and_ops_index": 42.1,
-        "artificial_analysis_legal_index": 29.4,
+        "artificial_analysis_finance_and_accounting_index": 37,
+        "artificial_analysis_strategy_and_ops_index": 42,
+        "artificial_analysis_legal_index": 29,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 28.8,
-        "artificial_analysis_economics_index": 31.6
+        "artificial_analysis_engineering_index": 29,
+        "artificial_analysis_economics_index": 32
+      }
+    },
+    {
+      "id": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
+      "creatorID": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
+      "name": "GLM-5.4 (High)",
+      "slug": "glm-5-4-high",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 43,
+        "artificial_analysis_strategy_and_ops_index": 50,
+        "artificial_analysis_legal_index": 38,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 40,
+        "artificial_analysis_economics_index": 41
       }
     },
     {
@@ -13946,15 +14554,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 51.8,
+        "artificial_analysis_intelligence_index": 52,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 53.3,
-        "artificial_analysis_strategy_and_ops_index": 57.6,
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 58,
         "artificial_analysis_legal_index": 52,
-        "artificial_analysis_healthcare_and_medical_index": 52.5,
-        "artificial_analysis_engineering_index": 57.8,
-        "artificial_analysis_economics_index": 55.3
+        "artificial_analysis_healthcare_and_medical_index": 52,
+        "artificial_analysis_engineering_index": 58,
+        "artificial_analysis_economics_index": 55
       }
     },
     {
@@ -14060,14 +14668,14 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 9.6,
+        "artificial_analysis_intelligence_index": 10,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 20.3,
-        "artificial_analysis_strategy_and_ops_index": 15.2,
-        "artificial_analysis_legal_index": 18.7,
+        "artificial_analysis_finance_and_accounting_index": 20,
+        "artificial_analysis_strategy_and_ops_index": 15,
+        "artificial_analysis_legal_index": 19,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 18.8,
+        "artificial_analysis_engineering_index": 19,
         "artificial_analysis_economics_index": 21
       }
     },
@@ -14117,15 +14725,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 22.5,
+        "artificial_analysis_intelligence_index": 22,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 33.6,
-        "artificial_analysis_strategy_and_ops_index": 34.8,
-        "artificial_analysis_legal_index": 32.9,
+        "artificial_analysis_finance_and_accounting_index": 34,
+        "artificial_analysis_strategy_and_ops_index": 35,
+        "artificial_analysis_legal_index": 33,
         "artificial_analysis_healthcare_and_medical_index": 31,
-        "artificial_analysis_engineering_index": 31.3,
-        "artificial_analysis_economics_index": 33.6
+        "artificial_analysis_engineering_index": 31,
+        "artificial_analysis_economics_index": 34
       }
     },
     {
@@ -14196,12 +14804,12 @@
         "artificial_analysis_intelligence_index": null,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 32.1,
+        "artificial_analysis_finance_and_accounting_index": 32,
         "artificial_analysis_strategy_and_ops_index": 30,
-        "artificial_analysis_legal_index": 28.5,
-        "artificial_analysis_healthcare_and_medical_index": 28.7,
+        "artificial_analysis_legal_index": 29,
+        "artificial_analysis_healthcare_and_medical_index": 29,
         "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": 32.1
+        "artificial_analysis_economics_index": 32
       }
     },
     {
@@ -14297,6 +14905,25 @@
         "artificial_analysis_healthcare_and_medical_index": null,
         "artificial_analysis_engineering_index": null,
         "artificial_analysis_economics_index": null
+      }
+    },
+    {
+      "id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+      "creatorID": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
+      "name": "GLM-5.4 (Max)",
+      "slug": "glm-5-4",
+      "evaluatedEffort": null,
+      "evaluatedAt": null,
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 42,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 51,
+        "artificial_analysis_strategy_and_ops_index": 52,
+        "artificial_analysis_legal_index": 43,
+        "artificial_analysis_healthcare_and_medical_index": 44,
+        "artificial_analysis_engineering_index": 48,
+        "artificial_analysis_economics_index": 47
       }
     },
     {
@@ -14421,15 +15048,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 61.9,
+        "artificial_analysis_intelligence_index": 62,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 62.7,
-        "artificial_analysis_strategy_and_ops_index": 63.8,
-        "artificial_analysis_legal_index": 60.3,
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 64,
+        "artificial_analysis_legal_index": 60,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 69.7,
-        "artificial_analysis_economics_index": 62.7
+        "artificial_analysis_engineering_index": 70,
+        "artificial_analysis_economics_index": 63
       }
     },
     {
@@ -14516,15 +15143,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 60.3,
+        "artificial_analysis_intelligence_index": 60,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 59,
-        "artificial_analysis_strategy_and_ops_index": 61.6,
-        "artificial_analysis_legal_index": 56.1,
-        "artificial_analysis_healthcare_and_medical_index": 54.1,
-        "artificial_analysis_engineering_index": 63.7,
-        "artificial_analysis_economics_index": 58.1
+        "artificial_analysis_strategy_and_ops_index": 62,
+        "artificial_analysis_legal_index": 56,
+        "artificial_analysis_healthcare_and_medical_index": 54,
+        "artificial_analysis_engineering_index": 64,
+        "artificial_analysis_economics_index": 58
       }
     },
     {
@@ -14535,15 +15162,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_intelligence_index": 3,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": null,
-        "artificial_analysis_strategy_and_ops_index": 4.8,
-        "artificial_analysis_legal_index": null,
+        "artificial_analysis_finance_and_accounting_index": 8,
+        "artificial_analysis_strategy_and_ops_index": 5,
+        "artificial_analysis_legal_index": 7,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": null,
-        "artificial_analysis_economics_index": null
+        "artificial_analysis_engineering_index": 10,
+        "artificial_analysis_economics_index": 8
       }
     },
     {
@@ -14554,15 +15181,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 42.8,
+        "artificial_analysis_intelligence_index": 43,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 54.1,
-        "artificial_analysis_strategy_and_ops_index": 56.9,
-        "artificial_analysis_legal_index": 49.6,
-        "artificial_analysis_healthcare_and_medical_index": 48.2,
+        "artificial_analysis_finance_and_accounting_index": 54,
+        "artificial_analysis_strategy_and_ops_index": 57,
+        "artificial_analysis_legal_index": 50,
+        "artificial_analysis_healthcare_and_medical_index": 48,
         "artificial_analysis_engineering_index": 50,
-        "artificial_analysis_economics_index": 51.3
+        "artificial_analysis_economics_index": 51
       }
     },
     {
@@ -14573,15 +15200,15 @@
       "evaluatedEffort": null,
       "evaluatedAt": null,
       "evaluations": {
-        "artificial_analysis_intelligence_index": 43.7,
+        "artificial_analysis_intelligence_index": 44,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
-        "artificial_analysis_finance_and_accounting_index": 51.1,
-        "artificial_analysis_strategy_and_ops_index": 54.5,
-        "artificial_analysis_legal_index": 46.9,
-        "artificial_analysis_healthcare_and_medical_index": 48.7,
-        "artificial_analysis_engineering_index": 49.7,
-        "artificial_analysis_economics_index": 49.5
+        "artificial_analysis_finance_and_accounting_index": 51,
+        "artificial_analysis_strategy_and_ops_index": 54,
+        "artificial_analysis_legal_index": 47,
+        "artificial_analysis_healthcare_and_medical_index": 49,
+        "artificial_analysis_engineering_index": 50,
+        "artificial_analysis_economics_index": 50
       }
     },
     {
